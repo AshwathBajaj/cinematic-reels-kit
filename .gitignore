@@ -1,0 +1,10 @@
+__pycache__/
+*.blend1
+*.mp4
+*.wav
+*.mp3
+v4/
+proof4.jpg
+captions4.json
+location.txt
+.env
