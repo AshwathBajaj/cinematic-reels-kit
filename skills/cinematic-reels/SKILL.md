@@ -7,9 +7,25 @@ description: Plan, animate, edit or review original vertical cel-shaded story re
 
 Start with the most urgent visible question. Decide what the viewer must understand before the next cut. Write a beat sheet with time, spoken phrase, visible evidence, acting, camera, light, caption and sound cue. Mark the time of the stressed word and the frame when its meaning becomes clear. Keep factual research separate from illustrative staging.
 
+## Default lead for new reels
+
+Use Elias Vale as the main boy unless the story calls for another lead. Append the Elias Vale collection from cinematic-reels-kit/assets/Elias-Vale.blend and move its Elias Vale root. Use the matching Elias-Vale.png sheet for visual continuity. Keep his tied crimson scarf, black hair with honey-blond streaks, freckles, warm brown eyes and teal shirt. Use Workbench flat lighting and object colors. Pose the neck pivot, brows, Blink, Focus, Smile, hips, knees and ankles. The continuous arms and fingers are neutral meshes. Add scene-specific deformation and check hand contact before animating. Preserve the master file.
+
+## Double twist and closing reveal
+
+For Elias mystery reels, introduce Elias by name in the opening. Start on a visible action with a surprising rule. In the first ten percent, show a detail that contradicts the obvious explanation. At the midpoint, give a character a reason to question that explanation, then introduce a second visible clue that changes what viewers think the character wants. In the last sixth, return to the same clue in context, resolve both questions with one action, and leave time for a consequence. Keep the first clue and the midpoint clue distinct. Use camera placement to protect the reveal and check the background, shadows and captions for spoilers.
+
+In One Shoe, Elias only takes left shoes. His father defends him and decides to investigate. A tracing smaller than Elias's foot rules out a shoe for himself. Match the tracing to the friend and the fitted left trainer. Close with payment, restitution and play.
+
+Before rendering, give public spaces a foreground, middle distance and background. Animate extras at different speeds. Build a recognizable activity into the first wide shot of each new location. Use material detail at the scale seen on camera, including paving joints, wall wear, light and sparse grass blades. Check each planted foot at contact, lift and landing. Parent fitted footwear to the ankle, keep a single sole and verify the contact shadow. Review handoffs from the actual camera.
+
+## Latest scene assets
+
+Use assets/Elias-Vale.blend for the original standing lead. For the moving version, see examples/one-shoe/base.py and story.py. Load world.py with story.py for the crowd, market surfaces, playground, and fitted footwear. Use examples/woodcarver for workshop staging and prop contact. The V5 ocean scene and texture library live in v5. Render in a working copy. Use the code and model sheet for review where Blender is unavailable.
+
 ## Reuse the V4 library before modeling
 
-Locate the private [cinematic-reels-kit](https://github.com/AshwathBajaj/cinematic-reels-kit) checkout. From this skill directory try ../../../cinematic-reels-kit for the workspace installation or ../.. for the repository copy. Confirm Ocean4.blend exists. Work in a separate copy. Keep reference footage and audio out of the library.
+Locate the [cinematic-reels-kit](https://github.com/AshwathBajaj/cinematic-reels-kit) checkout. From this skill directory try ../../../cinematic-reels-kit for the workspace installation or ../.. for the repository copy. Confirm Ocean4.blend exists. Work in a separate copy. Keep reference footage and audio out of the library.
 
 - **Cast.** Append the Cast collection from assets/Mother.blend, Sister.blend, Younger_brother.blend or Paddler.blend. In Blender use tools/append_actor.py to place the parent at a new mark. Names are Mother, Sister, Younger brother and Paddler. Use Workbench with Object colors. The swimmers include upper bodies. The seated actors include bent legs and feet. These assets use keyframes and mesh shape keys.
 - **Hand movement.** On Mother, both Wrist and fingers parents hold through frame 175, reach at slightly different times through 203 and settle through 240. Edit fingers() and limb() in ocean4.py for palms, taper, thumb, nails and creases. Adjust wrist target q, elbow e and root together in human(). Keep arms and wrists synchronized with tools/motion.py retime_actor(actor, first, duration) once per fresh append. Inspect palm contact at 1, 181, 193, 205 and 234 including the far side.

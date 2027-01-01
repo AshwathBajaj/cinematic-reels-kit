@@ -1,5 +1,20 @@
 # Cinematic reels kit
 
+[Read the reel skill](skills/cinematic-reels/SKILL.md) · [Elias model](assets/Elias-Vale.blend) · [V5 ocean kit](v5/README.md) · [One Shoe](examples/one-shoe) · [Woodcarver](examples/woodcarver)
+
+![Elias Vale character sheet](assets/Elias-Vale.png)
+
+## For Claude and other coding assistants
+
+Start with the skill above, then read the Python source for the scene you want to change. Binary Blender files require Blender to inspect geometry. Use the reference sheet for character continuity. Work in a copy and preserve the originals.
+
+- Append the Elias Vale collection from assets/Elias-Vale.blend. Rebuild with tools/elias.py in Blender 5.2.2.
+- In examples/one-shoe run `blender -b -P story.py -a` followed by `python grade.py`. The animation is computed at render time. Shoe.blend alone contains the opening setup. The script regenerates that file.
+- In examples/woodcarver render Lesson-v2.blend frames 1–240 into finalframes/ and The-Lesson-Final.blend frames 241–1440 into filmframes/. Run `python grade.py` from that directory.
+- Install the Python dependencies from requirements.txt and put FFmpeg on PATH. The example compositors export silent videos. Supply your own audio. Reference videos, audio recordings, private download files and render caches are excluded.
+
+## Original V4 library
+
 A reusable Blender 5.2.2 character library and a ten-second vertical ocean scene. Start by appending one actor or opening Ocean4.blend. The rendered scene uses object colors in Workbench. Sea, grain, captions and light bloom are added by finish4.py.
 
 ## Start with one character
