@@ -7,7 +7,7 @@ from swell import surface
 ff=os.environ.get('FFMPEG') or shutil.which('ffmpeg') or 'ffmpeg'
 caption=json.loads(Path('captions5.json').read_text(encoding='utf8')) if Path('captions5.json').exists() else []
 def typeface(size,label=False):
- for fn in ([os.environ.get('REELS_LABEL'),'C:/Windows/Fonts/georgiab.ttf','DejaVuSerif-Bold.ttf'] if label else [os.environ.get('REELS_FONT'),'C:/Windows/Fonts/ariblk.ttf','DejaVuSans-Bold.ttf']):
+ for fn in ([os.environ.get('REELS_LABEL'),'../fonts/Lato-Black.ttf','DejaVuSerif-Bold.ttf'] if label else [os.environ.get('REELS_FONT'),'../fonts/Lato-Black.ttf','DejaVuSans-Bold.ttf']):
   if fn:
    try:return ImageFont.truetype(fn,size)
    except OSError:pass
@@ -126,8 +126,8 @@ def frame(i):
   d.multiline_text((360,134),Path('location.txt').read_text(encoding='utf8').strip()[:int(min((i-43)*1.36,(101-i)*3.4))],font=label,align='center',anchor='ma',fill='#1e3856')
  words=next((w for start,w in caption[::-1] if t>=start),'')
  face=font if font.getlength(words)<=660 else typeface(int(52*660/font.getlength(words)))
- d.text((360,1029),words,font=face,anchor='mm',fill='#301a11',stroke_width=7,stroke_fill='#301a11')
- d.text((360,1024),words,font=face,anchor='mm',fill='#ffcf42',stroke_width=5,stroke_fill='#16121b')
+ d.text((360,850),words,font=face,anchor='mm',fill='#301a11',stroke_width=7,stroke_fill='#301a11')
+ d.text((360,845),words,font=face,anchor='mm',fill='#ffcf42',stroke_width=5,stroke_fill='#16121b')
  return im
 if __name__!='__main__':pass
 elif 'test' in sys.argv:

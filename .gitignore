@@ -8,3 +8,11 @@ proof4.jpg
 captions4.json
 location.txt
 .env
+
+*.dat
+*.log
+frames/
+filmframes/
+finalframes/
+progress
+Elias-V3-Cover.jpg

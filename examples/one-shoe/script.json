@@ -1,93 +1,300 @@
-{
-  "times": [
-    0,
-    3,
-    6,
-    9,
-    13,
-    17,
-    21,
-    25,
-    29,
-    32,
-    35,
-    39,
-    43,
-    47,
-    50,
-    54,
-    57,
-    61,
-    65,
-    68,
-    72,
-    75,
-    79,
-    83,
-    87,
-    91,
-    94,
-    97,
-    100,
-    104,
-    108,
-    112,
-    116,
-    120
-  ],
-  "lines": [
-    "Every Sunday, Elias stole a shoe.",
-    "But strangely\u2026",
-    "he never took the other one.",
-    "And it was always the left shoe.",
-    "In that crowded market, nobody noticed.",
-    "Until the shopkeeper discovered something disturbing.",
-    "Seven different pairs. Seven missing left shoes.",
-    "So the following Sunday, the shopkeeper waited.",
-    "And just as the boy reached for another...",
-    "he caught him.",
-    "When his father arrived, he asked, \u201cElias?\u201d",
-    "Then he turned to the shopkeeper.",
-    "\u201cMy son can be anything, but not a thief.",
-    "I\u2019ll find out for myself why he did it.\u201d",
-    "That night, his father asked him one question.",
-    "Where did all those shoes go?",
-    "Instead of answering, Elias unfolded a piece of paper.",
-    "A little footprint. Much smaller than his.",
-    "Please, Dad. Don't make me tell you.",
-    "So the next morning, his father followed him.",
-    "And what he saw...",
-    "would change the way he looked at his son forever.",
-    "The boy walked straight past the other children...",
-    "toward a little boy sitting completely alone.",
-    "He opened his bag...",
-    "and handed him another left shoe.",
-    "The other boy tried it on.",
-    "And for the first time, it finally fit.",
-    "That's when his father recognized the footprint.",
-    "The little boy had lost his right leg.",
-    "And his family couldn't afford a new shoe.",
-    "Elias had traced his friend's foot to find one that fit.",
-    "That afternoon, Dad bought the pair and returned the other seven."
-  ],
-  "bounds": [
-    0,
-    17,
-    35,
-    50,
-    68,
-    83,
-    100,
-    120
-  ],
-  "wav": [
-    "music-18s-763a443a2ec6.wav",
-    "music-19s-5827da4587a2.wav",
-    "music-16s-00a1d2526c0f.wav",
-    "music-19s-39260012a4a1.wav",
-    "music-15s-fe21b37cc6cc.wav",
-    "music-17s-406c0f60bc3b.wav",
-    "music-21s-3a7df33481d5.wav",
-    "music-120s-0d6f1534eefc.wav"
-  ]
-}
+[
+  {
+    "id": 1,
+    "start": 0,
+    "source": [
+      0,
+      3
+    ],
+    "line": "Every Sunday, Elias stole a shoe."
+  },
+  {
+    "id": 2,
+    "start": 3,
+    "source": [
+      3,
+      6
+    ],
+    "line": "But strangely\u2026"
+  },
+  {
+    "id": 3,
+    "start": 4.3,
+    "source": [
+      6,
+      9
+    ],
+    "line": "he never took the other one."
+  },
+  {
+    "id": 4,
+    "start": 5.9,
+    "source": [
+      9,
+      13
+    ],
+    "line": "And it was always the left shoe."
+  },
+  {
+    "id": 5,
+    "start": 8.8,
+    "source": [
+      13,
+      17
+    ],
+    "line": "In that crowded market, nobody noticed."
+  },
+  {
+    "id": 6,
+    "start": 11.8,
+    "source": [
+      17,
+      21
+    ],
+    "line": "Until the shopkeeper discovered something disturbing."
+  },
+  {
+    "id": 7,
+    "start": 14.8,
+    "source": [
+      21,
+      25
+    ],
+    "line": "Seven different pairs. Seven missing left shoes."
+  },
+  {
+    "id": 8,
+    "start": 18.6,
+    "source": [
+      25,
+      29
+    ],
+    "line": "So the following Sunday, the shopkeeper waited."
+  },
+  {
+    "id": 9,
+    "start": 21.85,
+    "source": [
+      29,
+      32
+    ],
+    "line": "And just as the boy reached for another..."
+  },
+  {
+    "id": 10,
+    "start": 24.35,
+    "source": [
+      32,
+      35
+    ],
+    "line": "he caught him."
+  },
+  {
+    "id": 11,
+    "start": 25.75,
+    "source": [
+      35,
+      39
+    ],
+    "line": "When his father arrived..."
+  },
+  {
+    "id": 13,
+    "start": 28.05,
+    "source": [
+      43,
+      47
+    ],
+    "line": "\u201cMy son can be anything, but not a thief."
+  },
+  {
+    "id": 14,
+    "start": 31.65,
+    "source": [
+      47,
+      50
+    ],
+    "line": "I\u2019ll find out for myself why he did it.\u201d"
+  },
+  {
+    "id": 15,
+    "start": 34.45,
+    "source": [
+      50,
+      54
+    ],
+    "line": "That night, his father asked him one question."
+  },
+  {
+    "id": 16,
+    "start": 37.85,
+    "source": [
+      54,
+      57
+    ],
+    "line": "Where did all those shoes go?"
+  },
+  {
+    "id": 17,
+    "start": 39.95,
+    "source": [
+      57,
+      61
+    ],
+    "line": "Instead of answering, Elias unfolded a piece of paper."
+  },
+  {
+    "id": 18,
+    "start": 43.35,
+    "source": [
+      61,
+      65
+    ],
+    "line": "A little footprint. Much smaller than his."
+  },
+  {
+    "id": 19,
+    "start": 46.35,
+    "source": [
+      65,
+      68
+    ],
+    "line": "Please, Dad. Don't make me tell you."
+  },
+  {
+    "id": 20,
+    "start": 49.35,
+    "source": [
+      68,
+      72
+    ],
+    "line": "So the next morning, his father followed him."
+  },
+  {
+    "id": 21,
+    "start": 52.75,
+    "source": [
+      72,
+      75
+    ],
+    "line": "And what he saw..."
+  },
+  {
+    "id": 22,
+    "start": 54.2,
+    "source": [
+      75,
+      79
+    ],
+    "line": "would change the way he looked at his son forever."
+  },
+  {
+    "id": 23,
+    "start": 57.8,
+    "source": [
+      79,
+      83
+    ],
+    "line": "The boy walked straight past the other children..."
+  },
+  {
+    "id": 24,
+    "start": 60.7,
+    "source": [
+      83,
+      87
+    ],
+    "line": "toward a little boy sitting completely alone."
+  },
+  {
+    "id": 25,
+    "start": 63.5,
+    "source": [
+      87,
+      91
+    ],
+    "line": "He opened his bag..."
+  },
+  {
+    "id": 26,
+    "start": 65.0,
+    "source": [
+      91,
+      94
+    ],
+    "line": "and handed him another left shoe."
+  },
+  {
+    "id": 27,
+    "start": 67.2,
+    "source": [
+      94,
+      97
+    ],
+    "line": "The other boy tried it on."
+  },
+  {
+    "id": 28,
+    "start": 68.85,
+    "source": [
+      97,
+      100
+    ],
+    "line": "And for the first time, it finally fit."
+  },
+  {
+    "id": 29,
+    "start": 71.85,
+    "source": [
+      100,
+      104
+    ],
+    "line": "That's when his father recognized the footprint."
+  },
+  {
+    "id": 30,
+    "start": 74.15,
+    "source": [
+      104,
+      108
+    ],
+    "line": "The little boy had lost his right leg."
+  },
+  {
+    "id": 31,
+    "start": 76.45,
+    "source": [
+      108,
+      112
+    ],
+    "line": "And his family couldn't afford a new shoe."
+  },
+  {
+    "id": 32,
+    "start": 78.75,
+    "source": [
+      112,
+      116
+    ],
+    "line": "Elias had traced his friend's foot to find one that fit."
+  },
+  {
+    "id": 33,
+    "start": 82.0,
+    "source": [
+      116,
+      120
+    ],
+    "line": "That afternoon, Dad bought the pair and returned the other seven."
+  },
+  {
+    "id": 34,
+    "start": 86,
+    "line": "He taught his son honesty. His son taught him compassion."
+  },
+  {
+    "id": 35,
+    "start": 88,
+    "line": "Would you have forgiven him?"
+  }
+]

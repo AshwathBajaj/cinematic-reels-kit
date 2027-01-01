@@ -4,6 +4,12 @@
 
 ![Elias Vale character sheet](assets/Elias-Vale.png)
 
+## V3 · The Boy Who Stole One Shoe
+
+[Build and audio instructions](examples/one-shoe/README.md) · [Lessons learned](docs/learnings.md) · [Pre-publish QA](docs/pre-publish.md)
+
+The original code uses the [MIT license](LICENSE). Original [artwork](ARTWORK.md) is all rights reserved. [Lato Black](fonts/OFL.txt) is included under SIL OFL 1.1. Shared texture maps live in assets/. The V4 and V5 cast exports are different rig generations. Use V5 for its continuous arm geometry.
+
 ## For Claude and other coding assistants
 
 Start with the skill above, then read the Python source for the scene you want to change. Binary Blender files require Blender to inspect geometry. Use the reference sheet for character continuity. Work in a copy and preserve the originals.
@@ -11,7 +17,7 @@ Start with the skill above, then read the Python source for the scene you want t
 - Append the Elias Vale collection from assets/Elias-Vale.blend. Rebuild with tools/elias.py in Blender 5.2.2.
 - In examples/one-shoe run `blender -b -P story.py -a` followed by `python grade.py`. The animation is computed at render time. Shoe.blend alone contains the opening setup. The script regenerates that file.
 - In examples/woodcarver render Lesson-v2.blend frames 1–240 into finalframes/ and The-Lesson-Final.blend frames 241–1440 into filmframes/. Run `python grade.py` from that directory.
-- Install the Python dependencies from requirements.txt and put FFmpeg on PATH. The example compositors export silent videos. Supply your own audio. Reference videos, audio recordings, private download files and render caches are excluded.
+- Install the Python dependencies from requirements.txt and put FFmpeg on PATH. One Shoe mixes local stems via audio.py. Without mix.wav its export is silent. Reference videos, audio recordings, private download files and render caches are excluded.
 
 ## Original V4 library
 

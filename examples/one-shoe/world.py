@@ -67,13 +67,13 @@ line(street,[(x/4,1.21,2.76+.27*sin(x/4*1.88)) for x in range(-36,37)],.008,brow
 # Grass clumps, turf, chalk, shadows, trees
 for i in range(880):
  x=U(-6,6);y=U(-4,6);r=U(.024,.074)
- ellipse(park,pick(['7a9c4c','8fad58','73954b','99b45e']),x,y,.0002+i*.0000001,r,r*.52)
+ ellipse(park,pick(['798856','949c65','777d50','a29d68']),x,y,.0002+i*.0000001,r,r*.52)
 for i in range(4800):
  x=U(-6.0,6.0);y=U(-6.8,5.3)
  if -.19<x<.58 and -.96<y<-.21:continue
  for j in [-1,0,1]:
   a=x+j*.012;h=U(.015,.066)*(1 if abs(x)>1 or y>1 else .51)
-  poly(park,pick(['577e3b','afc960','719b3d','a2bc54','5e8539']),(a-.004,y,.001),(a+.004,y,.001),(a+.014*j,y+.01,h))
+  poly(park,pick(['577e3b','aba66d','7b8144','989554','687446']),(a-.004,y,.001),(a+.004,y,.001),(a+.014*j,y+.01,h))
 for j in [-1,1]:tile(park,'f1efcd',-2.98,j*2.35,.004,5.96,.045)
 for i in range(74):
  a=i*2*pi/74;b0=(i+1)*2*pi/74

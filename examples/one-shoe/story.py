@@ -25,9 +25,11 @@ def people(name,shirt,sz):
  if sz>1:
   face.scale*=.91
   for j in [-1,1]:
-   rod(face,(j*.007,-.195,-.084),(j*.094,-.164,-.109),.019,'251728')
+   if name=='Dad':rod(face,(j*.007,-.195,-.084),(j*.094,-.164,-.109),.019,'251728')
    rod(face,(j*.02,-.19,.065),(j*.135,-.15,.066),.01,'251728')
   if name=='Keeper':
+   face.scale.x*=1.12
+   shape(face,(0,-.06,.239),(.26,.23,.148),'91411e')
    shape(face,(0,-.05,.2),(.249,.232,.142),'b35724')
    shape(face,(0,-.201,.139),(.255,.161,.028),'753729')
    for j in [-1,1]:
@@ -78,12 +80,15 @@ def act(a,x,y,yaw=0,lean=0,turn=0,emotion=0,walk=0,sit=0,reach={},tilt=0,lift=0)
  for i,j in enumerate((-1,1)):
   root=V((j*.18,-.023,.306))
   q=V(reach.get(j,(j*(.282+.031*abs(w)),-.12+.31*j*w-.3*sit,-.175+.1*w*w+.111*sit)))
+  using=a==N and (100<=t<108 or t>=117.72)
+  if using:q=V((j*.275,-.06,-.013))
   ray=q-root;d=ray.normalized();pole=V((j*.43,.64,-1))
   elbow=root+ray*.5+(pole-d*pole.dot(d)).normalized()*math.sqrt(max(.0006,.268**2-ray.length_squared*.25))
   hand=hands[i];hand.location=q;hand.rotation_euler=(max(-.55,min(1.49,math.atan2(elbow.z-q.z,elbow.y-q.y))),0,j*.14)
   gripping=a==E and j==1 and (t<3 or 29<=t<35)
-  hand['carve']=gripping
-  if gripping:hand.rotation_euler=(.59,0,.05)
+  hand['carve']=gripping or using
+  if using:hand.rotation_euler=(1.24,0,0)
+  if gripping:hand.rotation_euler=(.44,0,.05)
   if 87<=t<94 and a==E and j==-1:hand.rotation_euler=(-.045,0,.13)
   if 91<=t<94 and a==N:hand.rotation_euler=(.05,0,-.44)
   path=[(*pt,r*.84,r*.74) for pt,r in [(root,.078),(root.lerp(elbow,.48),.072),(root.lerp(elbow,.85),.06),(elbow,.059),(elbow.lerp(q,.19),.055),(elbow.lerp(q,.45),.052),(elbow.lerp(q,.88),.038),(q,.031),(q,.03)]]
@@ -94,13 +99,13 @@ def group(n):return obj(n,(0,0,0))
 red='dc2937';gold='f4b951';brown='723429';cream='ffe6bc'
 def shoe(color,j=1):
  a=group('Left trainer' if j==1 else 'Right trainer')
- box(a,(0,0,.028),(.082,.169,.027),cream)
- shape(a,(0,-.015,.069),(.083,.159,.06),color)
+ hull(a,'Tapered sole',[(.001,.062,.143,0,.8),(.006,.078,.16,0,.72),(.021,.082,.165,0,.71),(.029,.075,.154,0,.86)],'644138')
+ shape(a,(0,-.015,.069),(.083,.159,.064),color)
  shape(a,(0,.075,.098),(.079,.091,.07),color)
  shape(a,(0,.086,.15),(.054,.056,.023),'3e2130')
  for k in range(4):rod(a,(-.047,-.004-k*.024,.132-k*.006),(.047,-.004-k*.024,.132-k*.006),.006,'fff7d9')
  for m in [-1,1]:line(a,[(m*.076,-.091,.068),(m*.084,-.005,.078),(m*.075,.109,.114)],.011,cream)
- box(a,(-.036,.025,-.002),(.008,.069,.003),'582433');box(a,(0,-.044,-.002),(.044,.008,.003),'582433')
+ box(a,(-.036,.025,-.002),(.008,.069,.003),'edc482');box(a,(0,-.044,-.002),(.044,.008,.003),'edc482')
  return a
 worn=shoe('734036')
 for i in range(5):rod(worn,(-.072,-.048+i*.033,.026),(-.073,-.028+i*.033,.091),.005,'d3b371')
@@ -114,7 +119,7 @@ shop=group('Shop');street=group('Bazaar');home=group('Home');park=group('Footbal
 G=[worn,gate,shop,street,home,park,bench,pile,bag,ball,sticks,tree,cash,tear,A,B,blue]
 def plank(o,p,r,c):
  a=box(o,p,r,c);a.modifiers.clear();return a
-for o,col in [(shop,'d18a53'),(street,'dfaa73'),(home,'a36441'),(park,'85a452')]:
+for o,col in [(shop,'d18a53'),(street,'dfaa73'),(home,'a36441'),(park,'87905b')]:
  plank(o,(0,0,-.055),(30,30,.05),col)
 for i in range(19):
  for o in [home,shop]:
@@ -160,10 +165,11 @@ for i in range(12):plank(park,(0,2.95,.16*i),(1.32,.012,.007),'ead6ad')
 for j in [-1,1]:
  plank(bench,(j*.74,.12,.49),(.047,.045,.49),brown)
  plank(bench,(j*.74,-.15,.22),(.047,.048,.23),brown)
- for m in [-1,1]:rod(sticks,(j*.34,0,.54),(j*.34+.071*m,0,1.24),.021,'d7b37a')
- rod(sticks,(j*.34,0,.02),(j*.34,0,.54),.024,'b28b57')
- rod(sticks,(j*.34-.114,0,1.24),(j*.34+.114,0,1.24),.038,'593736')
- rod(sticks,(j*.34-.055,0,.88),(j*.34+.055,0,.88),.022,brown)
+ for m in [-1,1]:rod(sticks,(j*.315,-.123,.533),(j*.219,-.057+m*.069,1.164),.016,'cd9a62')
+ rod(sticks,(j*.36,-.155,.025),(j*.315,-.123,.533),.019,'ab7244')
+ rod(sticks,(j*.219,-.154,1.164),(j*.219,.047,1.164),.039,'452c2a')
+ rod(sticks,(j*.263,-.152,.868),(j*.263,-.021,.868),.022,brown)
+ shape(sticks,(j*.36,-.155,.024),(.033,.033,.025),'463036')
 for i in range(3):
  plank(bench,(0,.1-i*.148,.427),(1,.07,.041),'b6542d')
  plank(bench,(0,.176,.677+i*.145),(1,.041,.061),'bc6034')
@@ -183,25 +189,34 @@ camdata.sensor_fit='VERTICAL';camdata.sensor_height=36
 def camera(p,q,l=40):
  cam.location=p;cam.rotation_euler=(V(q)-V(p)).to_track_quat('-Z','Y').to_euler();camdata.lens=l
 def lerp(a,b):return V(a).lerp(V(b),u)
-times=json.loads(Path('script.json').read_text())['times']
-s.render.resolution_x=540;s.render.resolution_y=960;s.render.image_settings.compression=4
+shots=json.loads(Path('script.json').read_text())
+cfg=json.loads(Path('config.json').read_text())
+fps=cfg['fps']
+def timing(f):
+ actual=f/fps
+ i=max(i for i,k in enumerate(shots) if k['start']<=actual)
+ shot=shots[i];a,z=shot['source']
+ u=(actual-shot['start'])/(shots[i+1]['start']-shot['start'])
+ return shot['id'],u,a+u*(z-a)
+
+s.render.resolution_x,s.render.resolution_y=cfg["render"];s.render.image_settings.compression=4
 def draw(f):
  global t,u
- t=f/12;n=sum(v<=t for v in times);u=(t-times[n-1])/(times[n]-times[n-1]);u=.55*u+.45*ease(u)
- D.scale=(1.24,)*3;K.scale=(1.18,)*3
+ n,u,t=timing(f);u=.55*u+.45*ease(u)
+ bag.scale=(1,1,1);D.scale=(1.24,)*3;K.scale=(1.18,)*3
  for a in G+actors:hide(a);a.rotation_euler=(0,0,0)
  p=ease((u-.13)/.71);v=sin(pi*u)
  if 20<=n<=28:n-=1
  elif n==19:n=18;u=.88+u*.12
  if n in [1,3,4,6,7,8,9,10,11,12,13,14,33] and not(n==33 and u>.43):R(shop)
  if n==1:
-  r=ease((u-.38)*2.1);x=.139-.079*r;y=.12+.247*r;z=.937+.369*r
+  r=ease(.37+u*1.61);x=.139-.079*r;y=.12+.247*r;z=.937+.259*r
   R(A,(x,y,z),-.14*r);R(B,(-.116,.12,.937))
-  act(E,0,.688,0,.39,emotion=-.36,reach={1:(x,y+.118+.071*(1-ease(u*2.6))-.688,z+.214-.99+.145*(1-ease(u*2.6)))})
-  camera((x+.256,-1.46+.46*p,1.45+.2*r),(x,y,z+.093),85)
+  act(E,0,.688,0,.39,emotion=-.36,reach={1:(x,y+.076-.688,z+.189-.99)})
+  camera((x+.18,-1.64+.27*p,1.49),(0,.5,1.46),52)
  elif n==2:
-  R(street);x=-2+4*u;act(E,x,0,1.45,.03,-.34,0,1)
-  camera((x+.65,-1.08,.131),(x,0,.239+.031*sin(10*t)),24)
+  R(park);R(bench,(.45,1,0));R(ball,(.65,.31,.14));act(N,.54,.81,-.31,.24,-.22,-.47,sit=1);x=-.74+.95*u;act(E,x,0,1.45,.03,-.34,0,.81)
+  camera((-.16+.28*u,-2.25,1.28),(.246,.47,1.39),51)
  elif n==3:
   R(B,(-.116,.12,.937));camera((0,.119,2.47-.49*u),(-.1*u,.12,.94),50)
  elif n==4:
@@ -215,25 +230,25 @@ def draw(f):
  elif n in (6,7,12):
   R(pile,(0,-.09,.937))
   act(K,.02,.71,0,.51,-.39+.8*p,-.92,reach={1:(.24,-.43,-.1)})
-  if n==6:camera((-.48,1.42,2.47),(-.08+.39*u,-.09,1.07),41)
+  if n==6:camera((.42,-2.07,1.885),(.1,.41,1.47),40)
   if n==7:camera((-1.05+2.1*u,-.084,2.44),(-1.05+2.1*u,-.09,1),42)
   if n==12:
    act(D,-.79,.61,.58,.21,.55*p,-.48);camera((-.49,-2.62,1.82),(-.42+.28*p,.61,1.83),44)
  elif n in [8,9,10]:
   r=0 if n==8 else p if n==9 else 1
-  R(blue,(.13,.139,.937));act(E,0,.68+(1-u)*1.18*(n==8),0,.33,.22*(1-r),-.83 if n==10 else 0,.44 if n==8 else 0,reach={1:(.14,-.11-.309*r,-.071+.227*r)})
+  R(blue,(.13,.139,.937));act(E,0,.68+(1-u)*1.18*(n==8),0,.33,.22*(1-r),-.83 if n==10 else 0,.44 if n==8 else 0,reach={1:(.14,-.11-.345*r,-.069+.199*r)})
   if n==8:
-   R(pile,(0,-.39,.94));camera((.17,-1.94,1.14),(0,.8,1.43),70)
-  if n==9:camera((.39,-.79+.17*u,1.21),(.13,.23,1.074),64)
+   R(pile,(-.21,-.271,.94));act(K,.771,.74,-.39,.2,-.53,-.59);camera((.56,-4.39+.62*p,1.54),(.16,.58,1.26),29)
+  if n==9:camera((.28,-1.31+.13*u,1.25),(.104,.48,1.416),45)
   if n==10:
    act(K,.592,.571,-.59,.23,-.38,-.86,reach={-1:(-.344,-.143,.087)})
-   camera((.32,-1.15,1.25),(.13+.19*ease(u*5),.31,1.06+.549*ease(u*5)),35)
+   camera((.32,-2.21,1.31),(.31,.49,1.42),36)
  elif n==11:
   act(D,.06,1.73-1.07*u,0,.21,-.37,-.67,.69)
   camera((-.34,-1.45,1.03),(0,.85,1.61),39)
  elif n==13:
   act(D,0,.76,0,.34-.19*p,.4-.62*p,-.94+.67*p)
-  camera((-.57+1.11*u,-1.07,1.921),(0,.7,1.996),65)
+  camera((-.45+.91*u,-1.28,1.94),(0,.7,2.032),60)
  elif n==14:
   act(D,-.27,.65,.49,.12,.39,-.54);act(K,.68,.71,-.74,.24,-.41,-.55)
   camera((.44,-1.89+.28*p,1.91),(-.19,.6,1.94),62)
@@ -241,14 +256,14 @@ def draw(f):
   R(home);act(D,-.456,.635,1.09,.28,.19,-.73+.47*p)
   act(E,.408,.635,-.99,.38+.13*v,.22*p,-.92,reach={1:(.118,-.417,.03),-1:(.029+.028*sin(t*9),-.412,.079)})
   if n==15:camera((.19,-3.14+.51*u,1.55),(0,.37,1.37),35)
-  if n==16:camera((.751,-.95+.36*u,2.01),(-.384,.583,1.997),70)
+  if n==16:camera((.39,-1.22+.21*u,1.93),(-.384,.583,1.997),60)
   if 57<=t<65:
    slide=ease((t-57.12)/2.55)
    R(page,(.232-.258*slide,-.023,.944),-.23+.31*slide)
    page.scale.x=.44+.56*slide
    if t<61:camera((.12,-.57,2.13),(.18-.17*slide,-.001,.95),49)
    else:camera((-.061,-.185,1.927-.21*p),(-.02,-.01,.94),55)
-  if n==18 and t>=65:camera((.05 if t>65 else .63,-.79+.24*u,1.56),(.321,.534,1.578),78 if t>=65 else 67)
+  if n==18 and t>=65:camera((.079,-1.12+.051*p,1.6),(.322,.54,1.62),53)
   if t>64:
    face=info[E][2].children[0]
    tear.parent=face;R(tear,(.091,-.186+.018*p,-.046-.067*p))
@@ -257,7 +272,7 @@ def draw(f):
   act(E,x,0,1.57,.115,-.23,.02,.71,reach={-1:(-.279,-.09,-.12)})
   R(bag,(x+.08,-.317,.424+.032*sin(t*10)),1.51)
   act(D,x-2,.59,1.45,.1,-.56,-.34,.56)
-  if n==19:camera((x-1.8,-3.38,1.75),(x-.87,.04,1.08),33)
+  if n==19:camera((x-1.54,-5.53,1.75),(x-.94,.04,1.18),31)
   else:
    R(tree,(x-1.37,-.1,0));camera((x-1.95,-5.41+1.02*u,1.54),(x-1.972,.53,1.89),100 if n==20 else 72)
  else:
@@ -271,34 +286,35 @@ def draw(f):
    act(K,-1.45+2.02*u,-.98,1.36,walk=.87);act(D,1.73-1.49*u,-.71,-1.56,walk=.8)
    for child in (K,D):child.scale=(.78,)*3;child.location.z=.79+.041*abs(sin(t*10.1))
    act(E,-.65+1.02*u,.54,1.36,.13,-.18,.06,.48)
-   camera((-1.69+2.05*u,-4.14,.82),(0,0,1.09),34)
+   camera((-1.69+2.05*u,-5.81,1.36),(0,0,1.09),29)
   elif n==33:
    if u<=.43:
     hide(park);hide(bench);R(pile,(0,-.12,.937));act(K,.4,.71,-.38,.38,-.4,.7);act(D,-.45,.64,.86,.31,.31,.62,reach={1:(.204,-.39,-.035)});R(cash,(-.31+u,.104,.96),.23);camera((0,-1.93,1.84),(0,.35,1.39),36)
    else:
     m=(u-.43)/.57;hide(bench);act(E,-1.07+.5*m,.21,1.14,.37,0,1,.83)
-    act(N,.84,0,-.47,.21,-.28,1,lift=.048*v);R(sticks,(.84,-.114,.01),-.47)
+    act(N,.84,0,-.47,.21,-.28,1,lift=0);R(sticks,(.84,0,0),-.47)
     R(ball,(-.395+1.16*m,-.157,.143+.22*sin(m*pi)),m*6)
-    camera((.31,-3.23-m*3,1.19+1.44*m),(0,0,1),34)
+    camera((.31,-4.72-m*2,1.19+1.44*m),(0,0,1),32)
   else:
-   stand=ease((u-.22)*1.62) if n==29 else float(n in [30,32])
+   stand=1 if n==29 else float(n in [30,32])
    act(N,.29,-.177-.23*stand,-.19,.32-.31*stand,-.28,-.51 if n<25 else .85*v if n<27 else 1,sit=1-stand,lift=.081*sin(pi*stand),reach={j:(.305*j,-.128,-.047) for j in [-1,1]} if stand else ({-1:(-.143,-.38,.237),1:(.026,-.327,.217)} if n==25 else {}))
-   if n==23:camera((1.07,-3.55+.84*u,1.31),(.27,-.17,1.26),85)
+   if n==23:camera((1.07,-3.47+.35*u,1.31),(.27,-.17,1.26),85)
    if n in [24,25]:
+    R(bush,(.05*(1-p),-.01,.031))
     act(E,-.44,-.453,1.19,.35,.21,.31,sit=.77,reach={-1:(-.114,-.253-.143*p*(n==25),-.009+.123*p if n==24 else .117),1:(.22,-.31,-.066)})
     R(bag,(-.092,-.549,.40-.137*p if n==24 else .254))
-    R(A,(-.122+.221*p*(n==25),-.568,.706+.126*p if n==24 else .835),1.35)
-    if n==24:camera((-.63,-1.51,1.63),(-.091,-.531,.77),51)
-    else:camera((0,-1.97,1.03),(.025,-.53,.856),70)
+    R(A,(-.122+.221*p*(n==25),-.568,.697+.108*p if n==24 else .806),1.35)
+    if n==24:camera((-.19,-3.08,1.39),(-.062,-.4,1.084),40)
+    else:camera((-.04,-3.05,1.23),(-.049,-.41,1.085),46)
    if n==27 and u>.64:n=28
-   if n in [26,27]:camera((-.25+.36*u,-1.478+.14*u,1.253),(.256,-.21,1.171),74)
+   if n in [26,27]:camera((-.25+.36*u,-1.76+.1*u,1.253),(.256,-.21,1.20),61)
    if n==28:
-    act(D,0,-2,0,.26,-.08,-.48+.798*p);camera((.18,-3.72+.431*u,2.021),(0,-2.069,1.987),70)
+    act(D,0,-2,0,.26,-.08,-.48+.798*p);camera((.18,-3.97+.311*u,2.021),(0,-2.069,2.034),57)
    if n in [29,30,32]:
-    R(sticks,(.29,-.545,.009),-.19)
+    R(sticks,(.29,-.407,0),-.19)
     
-    if n==29:camera((.545,-2.38,1.19-.51*p),(.29,-.448,1.183-1.016*p),61)
-    if n==30:camera((.03,-3.64-.383*u,1.172),(.27,-.42,.951),47)
+    if n==29:camera((.17,-2.25-1.23*p,1.45),(.29,-.448,1.46-.48*p),45)
+    if n==30:camera((.59,-3.53-.44*u,1.24),(.27,-.42,.98),45)
     if n==32:
      R(page,(.035,-.597,.008),.05)
      camera((.307,-1.57,.928),(.193,-.575,.096),47)
@@ -312,6 +328,13 @@ for person in [K,D]:
   if part.scale.x==0:continue
   if .018<part.scale.x<.021 and part.location.z<-.075:part['beard']=1
 exec(Path('world.py').read_text('utf8'))
+bush=group('Near hedge');G.append(bush)
+for i in range(44):
+ x=-.55+i*.036
+ z=.48+.04*cos(12*x)+.07*sin(i*3.51)
+ leaf0=shape(bush,(x,-1.12-.04*cos(i),z),(.084,.088,.152),['48644a','576e43','81904d','364f40'][i%4])
+ leaf0.rotation_euler.y=sin(i*1.73)*.92
+shape(bush,(0,-1.03,.15),(1.3,.19,.356),'3b5741')
 cache={a:[o for o in a.children_recursive if not o.hide_render] for a in G+actors}
 def update(scene,*args):
  draw(scene.frame_current-1)
@@ -326,13 +349,23 @@ def update(scene,*args):
   info[D][2].rotation_euler.x+=.052*sin(t*4)
   info[D][2].rotation_euler.z+=.071*cos(t*3.1)
 
-s.frame_start=1;s.frame_end=1440;s.render.fps=12;s.render.filepath=str(here/'frames')+os.sep
+s.frame_start=1;s.frame_end=round(shots[-2]['start']*fps);s.render.fps=fps;s.render.filepath=str(here/'frames')+os.sep
 s.render.use_persistent_data=True
-for i,t0 in enumerate(times[:-1]):s.timeline_markers.new('Shot %02d'%(i+1),frame=t0*12+1)
+for k in shots[:-2]:s.timeline_markers.new('Shot %02d'%k['id'],frame=round(k['start']*fps)+1)
+exec(Path('headroom.py').read_text('utf8'))
 b.app.handlers.frame_change_pre.append(update)
+b.app.handlers.frame_change_post.append(inspect_heads)
 update(s)
-if '--samples' in sys.argv:
- s.render.resolution_percentage=49
- for i,tm in enumerate([4,14,43,48,59,62,70,75,77,82,103,105,109,113,119]):
-  s.frame_set(int(12*tm)+1);s.render.filepath=str(here/('test/%02d.png'%i));b.ops.render.render(write_still=True)
-else:b.ops.wm.save_as_mainfile(filepath=str(here/'Shoe.blend'))
+if '--check-heads' in sys.argv:
+ from types import SimpleNamespace
+ for fid in range(1,s.frame_end+1):
+  draw(fid-1)
+  inspect_heads(SimpleNamespace(frame_current=fid))
+ print('Checked frames',s.frame_end)
+elif '--samples' in sys.argv:
+ s.render.resolution_percentage=34
+ for i,k in enumerate(shots[:-2]):
+  s.frame_set(round((k['start']+shots[i+1]['start'])*fps*.5)+1);s.render.filepath=str(here/('test/%02d.png'%i));b.ops.render.render(write_still=True)
+else:
+ s.render.filepath='//frames/'
+ b.ops.wm.save_as_mainfile(filepath=str(here/'Shoe.blend'))

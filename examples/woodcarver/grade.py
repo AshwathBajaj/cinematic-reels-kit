@@ -7,7 +7,7 @@ import json,shutil
 ff=os.environ.get('FFMPEG') or shutil.which('ffmpeg') or 'ffmpeg'
 caption=json.loads(Path('captions5.json').read_text(encoding='utf8')) if Path('captions5.json').exists() else []
 def typeface(size,label=False):
- for fn in ([os.environ.get('REELS_LABEL'),'C:/Windows/Fonts/georgiab.ttf','DejaVuSerif-Bold.ttf'] if label else [os.environ.get('REELS_FONT'),'C:/Windows/Fonts/ariblk.ttf','DejaVuSans-Bold.ttf']):
+ for fn in ([os.environ.get('REELS_LABEL'),'../../fonts/Lato-Black.ttf','DejaVuSerif-Bold.ttf'] if label else [os.environ.get('REELS_FONT'),'../../fonts/Lato-Black.ttf','DejaVuSans-Bold.ttf']):
   if fn:
    try:return ImageFont.truetype(fn,size)
    except OSError:pass
@@ -58,7 +58,7 @@ def landscape(wet):
     d.line((xx1,yy1,xx1+cos(ang)*11,yy1+R.uniform(7,26)*(1-.5*u)),fill=col,width=5)
  return np.array(sky)
 summer=landscape(0);rain=landscape(1)
-maps=[c.imread('../../v5/assets/'+m+'.png',0).astype('f') for m in ['paper','edge-x','edge-y','ink-pressure']]
+maps=[c.imread('../../assets/'+m+'.png',0).astype('f') for m in ['paper','edge-x','edge-y','ink-pressure']]
 paper=(maps[0]-128)/14;dx=(maps[1]-128)/48;dy=(maps[2]-128)/48;pressure=maps[3]/255
 mapx=Xp+dx;mapy=Yp+dy
 drops=rng.random((470,4))
@@ -124,7 +124,7 @@ def frame(i):
     d.line((xx1,yy1,xx1+cos(ang)*11,yy1+R.uniform(7,26)*(1-.5*u)),fill=col,width=5)
  return np.array(sky)
 summer=landscape(0);rain=landscape(1)
-maps=[c.imread('../../v5/assets/'+m+'.png',0).astype('f') for m in ['paper','edge-x','edge-y','ink-pressure']]
+maps=[c.imread('../../assets/'+m+'.png',0).astype('f') for m in ['paper','edge-x','edge-y','ink-pressure']]
 paper=(maps[0]-128)/14;dx=(maps[1]-128)/48;dy=(maps[2]-128)/48;pressure=maps[3]/255
 mapx=Xp+dx;mapy=Yp+dy
 drops=rng.random((470,4))
@@ -167,8 +167,8 @@ def frame(i):
    if A[yy,xx]<128:d.ellipse((xx,yy,xx+2,yy+2),fill='#ffebbc')
  words=next(w for start,w in reversed(caption) if t>=start)
  face=font if font.getlength(words)<658 else typeface(int(52*655/font.getlength(words)))
- d.text((360,1028),words,font=face,anchor='mm',fill='#301a11',stroke_width=7,stroke_fill='#301a11')
- d.text((360,1023),words,font=face,anchor='mm',fill='#ffcf42',stroke_width=5,stroke_fill='#16121b')
+ d.text((360,850),words,font=face,anchor='mm',fill='#301a11',stroke_width=7,stroke_fill='#301a11')
+ d.text((360,845),words,font=face,anchor='mm',fill='#ffcf42',stroke_width=5,stroke_fill='#16121b')
  return im
 if __name__=='__main__':
  if 'test' in sys.argv:

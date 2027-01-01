@@ -7,6 +7,14 @@ description: Plan, animate, edit or review original vertical cel-shaded story re
 
 Start with the most urgent visible question. Decide what the viewer must understand before the next cut. Write a beat sheet with time, spoken phrase, visible evidence, acting, camera, light, caption and sound cue. Mark the time of the stressed word and the frame when its meaning becomes clear. Keep factual research separate from illustrative staging.
 
+## Reel delivery rules
+
+- Target 60–90 seconds unless the brief requires another duration. Identify the payoff character in the first third. Keep the reason for their importance concealed. Show the hook within two seconds.
+- Nothing under feet except fitted footwear and the intended surface. Check for extra soles, unmotivated slabs, sliding and missing contact shadows. Props must touch hands. Parent held items or solve the wrist to the handle. Check the approach, grip, release and reverse angle. Pin crutch pads and handgrips to the character.
+- Render moving shots at 24 distinct poses per second and at least 720 × 1280. Review the opening, camera extremes and final frame of every shot. Use the headroom report in examples/one-shoe, then inspect the actual render.
+- Position normal captions 62–70% down from the top or use a high alternate around 13%. Protect faces and gestures. Use the bundled Lato Black font. Reserve two seconds for the takeaway card and a separate beat for the question.
+- Check the encoded track near −14 LUFS integrated and at or below −1 dBTP. Review the cover at mobile size. Complete docs/pre-publish.md before delivery.
+
 ## Default lead for new reels
 
 Use Elias Vale as the main boy unless the story calls for another lead. Append the Elias Vale collection from cinematic-reels-kit/assets/Elias-Vale.blend and move its Elias Vale root. Use the matching Elias-Vale.png sheet for visual continuity. Keep his tied crimson scarf, black hair with honey-blond streaks, freckles, warm brown eyes and teal shirt. Use Workbench flat lighting and object colors. Pose the neck pivot, brows, Blink, Focus, Smile, hips, knees and ankles. The continuous arms and fingers are neutral meshes. Add scene-specific deformation and check hand contact before animating. Preserve the master file.
@@ -21,7 +29,7 @@ Before rendering, give public spaces a foreground, middle distance and backgroun
 
 ## Latest scene assets
 
-Use assets/Elias-Vale.blend for the original standing lead. For the moving version, see examples/one-shoe/base.py and story.py. Load world.py with story.py for the crowd, market surfaces, playground, and fitted footwear. Use examples/woodcarver for workshop staging and prop contact. The V5 ocean scene and texture library live in v5. Render in a working copy. Use the code and model sheet for review where Blender is unavailable.
+Use assets/Elias-Vale.blend for the original standing lead. For the moving version, see examples/one-shoe/base.py and story.py. Load world.py with story.py for the crowd, market surfaces, playground, and fitted footwear. Use examples/woodcarver for workshop staging and prop contact. Find the V5 ocean in v5 and the shared paper and ink maps in assets. Render in a working copy. Use the code and model sheet for review where Blender is unavailable.
 
 ## Reuse the V4 library before modeling
 
@@ -32,7 +40,7 @@ Locate the [cinematic-reels-kit](https://github.com/AshwathBajaj/cinematic-reels
 - **Acting.** V4 shifts gaze around frame 209 and turns the head through 218. Animate blink, pupil, brow and mouth separately. Attach brow strokes to the moving brow. Offset shoulder and head movement while keeping planted hands still. Test the face at maximum compression and in profile.
 - **Ink and textures.** In assets/ use paper.png centered on 128 at 1/14 strength, ink-pressure.png divided by 255, and edge-x.png and edge-y.png centered on 128 divided by 48 for pixel offsets. Run tools/textures.py to regenerate maps. Keep the paper fixed and the hair tufts and creases attached to the character. Check the composite because the Blender preview omits the sea and paper.
 - **Water.** swell.py defines three directional deep-water waves in metres and seconds. Use surface() for shading and buoyancy() for height, pitch and roll on the same clock. Check bow and stern against the sea. Foam and contact shadows in finish4.py are composited approximations. Update wake positions and horizon for new staging.
-- **Focus and lettering.** Blur the sea and sun before combining with sharp actors. At 360 × 640 use 4.5–5.1 px blur for close-ups and 0.4–0.5 px for wide shots. Spread a warm glow around a soft sun with short broken reflections. At 720 × 1280 use 52 px heavy yellow lettering, a 5 px outline, a 7 px shadow stroke, 660 px maximum text width and center at y=1024. Check the longest phrase. Set REELS_FONT and REELS_LABEL for custom fonts.
+- **Focus and lettering.** Blur the sea and sun before combining with sharp actors. At 360 × 640 use 4.5–5.1 px blur for close-ups and 0.4–0.5 px for wide shots. Spread a warm glow around a soft sun with short broken reflections. At 720 × 1280 use 52 px heavy yellow lettering, a 5 px outline, a 7 px shadow stroke, 660 px maximum text width and center at y=845. Check the longest phrase. Set REELS_FONT and REELS_LABEL for custom fonts.
 
 ## Choose an opening
 
@@ -57,7 +65,7 @@ Locate the [cinematic-reels-kit](https://github.com/AshwathBajaj/cinematic-reels
 
 ## Place text and sound
 
-- Center short yellow bold captions with dark edging around 78–82% down the picture. Use one semantic group, often 1–5 words. Change at the spoken phrase, preserving pauses. Shift above hands, faces, critical props and platform controls. Place a brief dark location/date label high against clear sky when needed.
+- Center short yellow bold captions with dark edging around 62–70% down the picture. Use one semantic group, often 1–5 words. Change at the spoken phrase, preserving pauses. Shift above hands, faces, critical props and platform controls. Place a brief dark location/date label high against clear sky when needed.
 - Keep separate tracks for narration, character lines, ambience, spot effects and original or licensed score. Use a close, clear narrator over a quieter continuous bed. Let ambience bridge picture cuts. Lower the bed under consonants and leave space for a character reply.
 - Align a contact sound to the first contact frame. Lead a whip with a short air movement and end it at the landing. Use small ticks for a graphic reveal, splashes for strokes, cloth for a turn, or a distant crowd for scale. Choose only cues that add information. Keep the score moving underneath instead of restarting it on every edit.
 - Check on a phone speaker and in mono. Listen for dialogue buried by impacts, abrupt ambience gaps, and competing voices. Use only authorized audio. If narration is pending, provide a timed script and keep the voice track empty.
