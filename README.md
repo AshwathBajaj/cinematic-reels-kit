@@ -58,3 +58,15 @@ Edit ocean4.py and run the following only in your working copy. This regenerates
     python tools/textures.py
 
 The texture PNGs are exported for reuse in other tools. finish4.py recreates the same fields procedurally. Camera, framing, timing, wave foam and typography are tuned for 240 frames at 24 fps. For a new camera update the compositor horizon and focus schedule too. See [the skill](skills/cinematic-reels/SKILL.md) for posing, motion, water, caption and review guidance.
+
+### The Half opening pilot
+
+The [shot list](stories/the-half.md) covers 90 seconds. The editable scene covers the first 13 seconds. Use Blender 5.2.2, Python with NumPy, OpenCV and Pillow, and FFmpeg on PATH. Supply your own 13-second audio mix. Run from the kit root.
+
+    blender -b -P examples/the-half/story.py -P tools/check_framing.py -a -- --step 6
+    python examples/the-half/grade.py mix.wav raw.mp4
+    bash tools/master_audio.sh raw.mp4 pilot.mp4
+    python tools/contact_sheet.py pilot.mp4 --every 1.5 --cols 3
+    python tools/check_reel.py pilot.mp4 --pilot-seconds 13
+
+The scene builder regenerates The-Half.blend and tracks.json. Save manual edits under another name. The compositor adds sky, sea, paper grain and captions after rendering.

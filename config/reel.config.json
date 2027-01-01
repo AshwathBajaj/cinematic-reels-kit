@@ -1,0 +1,43 @@
+{
+  "length_seconds": {
+    "min": 60,
+    "max": 90
+  },
+  "render": {
+    "width": 720,
+    "height": 1280,
+    "fps": 24,
+    "hold_on_twos_for_acting": true
+  },
+  "export": {
+    "width": 1080,
+    "height": 1920,
+    "scale_filter": "lanczos"
+  },
+  "safe_zone": {
+    "top": 0.12,
+    "bottom": 0.72
+  },
+  "captions": {
+    "y": 845,
+    "y_top": 170,
+    "top_shots": [],
+    "max_words": 5,
+    "font_size_max": 58
+  },
+  "end_card": {
+    "start_seconds": 88,
+    "y": 820,
+    "line_gap": 56,
+    "font_size": 46
+  },
+  "audio": {
+    "target_lufs": -14,
+    "true_peak_dbfs": -1.5,
+    "loudness_range": 9
+  },
+  "quality_gates": {
+    "min_effective_fps": 20,
+    "min_height": 1280
+  }
+}

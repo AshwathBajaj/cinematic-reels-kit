@@ -95,3 +95,7 @@ Approximate times from four supplied edits at 23.976 fps. These observations des
 | Why He Let Maggots Eat Him Alive, 92.88 s | 0–2 s a wide confrontation gives way to a rotating overhead view. 3–6 s detail to face. 6.5–10 s a blurred move reveals the group, then the foreground face stays sharp as others recede. At 40–50 s small wet sounds and a brief animal call punctuate the explanation. |
 | Why She Risked Her Son’s Life, 98.39 s | 0–3 s tight hands and eyes widen into an offshore view with a high location label and ticking accents. 3–8 s changing angles and expanding negative space make separation visible. Around 45–48 s a repeated character line and splashes occupy a pause in narration. Sunset and night later mark elapsed time. |
 
+
+## Pilot approval and visual continuity
+
+Use the pilot cutoff in the shot list. Include the whole action at the cutoff and pause for review when requested. Check a contact sheet with guides at 12% and 72% and run the framing check every six frames. Compare the opening clue with its later reveal at phone size. Keep the boat markings, scratch and post in the same relative positions. Reserve the final two seconds for the end card.
