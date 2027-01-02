@@ -56,3 +56,4 @@ This table records the original review. See the V3 notes above for subsequent fi
 | Opening wide | The boats hid the straight keel mark and the sun reflection repeated in a grid. | Curve the groove into open sand and vary the phase of water ripples across the frame. |
 | The Half, walking and running | A rigid wrap let knees pierce the hem. The braids swung toward the face. | Drive each pleated side from its knee, hide the enclosed thigh and trail the braids behind the direction of travel. Inspect the swing and planted poses. |
 | Sunday Price | The upstream cut ran short and the pilot showed an opaque caption band. | Time shots against the voice track and check caption alpha over light and dark scenes before export. |
+| Sunday Price V2 | Bloom washed out Edith’s hair against the window. | Check the brightest close-up before locking the grade. Review each caption against the replacement narration. |

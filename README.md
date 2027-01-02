@@ -72,3 +72,5 @@ The [shot list](stories/the-half.md) covers 90 seconds. The editable scene cover
 The scene builder regenerates The-Half.blend and tracks.json. Save manual edits under another name. The compositor adds sky, sea, paper grain and captions after rendering.
 
 [Block animation guide](docs/block-mode.md) · [Sunday Price example](examples/sunday-price/)
+
+[Sunday Price V2 · toy town and reusable lighting](examples/sunday-price/v2/)

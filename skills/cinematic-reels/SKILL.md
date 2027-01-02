@@ -24,6 +24,14 @@ Use the pinned roblox-style-video director, compile local3d boards, check drift,
 
 Time every cut against the recorded voice. Compare the director’s actual duration with the target. If the director shortens the film, build an explicit timeline for the approved story. A still fallback in the assembler can mask missing animation. Check the plan before encoding. Review the first ten seconds and each prop transfer, keep captions off clues, and run the final audio, motion, framing and caption checks.
 
+### Toy lighting and acting for every block reel
+
+Start with examples/sunday-price/v2/README.md. Bevel hard silhouettes and keep seams visible in close-ups. Use a Principled clearcoat with spatially varying roughness. Keep faces readable under a low warm key with cool sky fill, indirect bounce, grounded shadows and restrained bloom. Check bright hair against windows. Set focus on the speaking face or the clue. Use full global illumination in offline Cycles renders or identify the screen-space approximation when using the fast renderer.
+
+Build street scenes from modular storefronts with signs, glazing, trim and plants. For an establishing crane shot, choreograph pedestrians with offset gait phases, separated lanes and different silhouettes. Finish the move on a story clue. Keep crowds outside quiet dialogue scenes when they would distract.
+
+Animate the gaze toward the listener or held object with a small lead before head movement. Offset blinks, brows and smiles. Inspect both sides of each cut. For the single narrator, request connected conversational speech, natural breaths, soft consonants and varied pacing. Play the entire take, mark the actual phrase boundaries and preserve silence around the reveal. Caption after timing the performance. Review the final mix and judge the face, prop and caption together.
+
 ## Reel delivery rules
 
 - Target 60–90 seconds unless the brief requires another duration. Identify the payoff character in the first third. Keep the reason for their importance concealed. Show the hook within two seconds.

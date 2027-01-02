@@ -30,3 +30,15 @@ Use a separate checkout. The standard workflow needs Node 18+ and FFmpeg. Sunday
 - Upstream draft, standard and high profiles render plates below 720×1280. Choose ultra for native final plates. The Blender integration upstream offers still frames for director episodes. This example uses a separate animation adapter.
 - For OpenCV blendLinear(background, text, ...), pass 1-alpha first and alpha second. Reversing the two creates a dark bar. Review actual frames with the sound muted.
 - Block hands should stay simple. Attach props relative to the wrist, compensate for the cup radius and check positions before, during and after each handoff.
+
+## Toy-film workflow
+
+See [Sunday Price V2](../examples/sunday-price/v2/) for the tested build and renderer.
+
+### Toy lighting and acting for every block reel
+
+Start with examples/sunday-price/v2/README.md. Bevel hard silhouettes and keep seams visible in close-ups. Use a Principled clearcoat with spatially varying roughness. Keep faces readable under a low warm key with cool sky fill, indirect bounce, grounded shadows and restrained bloom. Check bright hair against windows. Set focus on the speaking face or the clue. Use full global illumination in offline Cycles renders or identify the screen-space approximation when using the fast renderer.
+
+Build street scenes from modular storefronts with signs, glazing, trim and plants. For an establishing crane shot, choreograph pedestrians with offset gait phases, separated lanes and different silhouettes. Finish the move on a story clue. Keep crowds outside quiet dialogue scenes when they would distract.
+
+Animate the gaze toward the listener or held object with a small lead before head movement. Offset blinks, brows and smiles. Inspect both sides of each cut. For the single narrator, request connected conversational speech, natural breaths, soft consonants and varied pacing. Play the entire take, mark the actual phrase boundaries and preserve silence around the reveal. Caption after timing the performance. Review the final mix and judge the face, prop and caption together.
