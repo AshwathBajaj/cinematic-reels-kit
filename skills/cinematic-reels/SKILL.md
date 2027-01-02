@@ -5,7 +5,24 @@ description: Plan, animate, edit or review original vertical cel-shaded story re
 
 # Direct a vertical story reel
 
+## Default narrator for every reel — The Half V2
+
+Use the single approved Sound narrator from The Half V2 Final for all new reels unless the user requests a change. Read this before casting. Use the same adult daughter voice for narration and every quoted line, including Grandma. Keep one speaker even when the story has several characters.
+
+1. Locate the kit at ../.. from the repository skill or ../../../cinematic-reels-kit from the workspace skill. Read config/narrator.local.json privately. Use its voice_id with Sound get_voice and verify the returned ID. Keep the ID out of logs, public files and prompts. On a new machine follow docs/narrator.md to reconnect the saved voice. If unavailable, report the missing connection. Never silently recast, clone the recording, run voice auditions or use system TTS.
+2. Read config/narrator.json for the approved performance direction. Send natural paragraphs through Sound extend_audio with that same voice_id for every section. Start with one performance. Keep full sentences together, usually 15–25 seconds per thought group. Preserve connected speech, contractions, natural breaths and variation in emphasis. Avoid a pause after every word. Never send the 1–5 word subtitle groups as voice prompts.
+3. Read dialogue in the narrator’s own voice. Attribute quotes clearly. Explain who did what, why it mattered and what the ending means. Listen without the picture once. If a listener needs to count people or boats, make that count unambiguous.
+4. Edit the pictures to the recording. Remove stray lead-ins, keep breaths, match levels at paragraph joins, then align captions and words.json to the actual speech. Use the V2 dry WAV as a listening reference only. Follow docs/narrator.md for the mix and QA. Avoid regenerating a good take. Correct only a specific audible problem within Sound’s limits.
+
 Start with the most urgent visible question. Decide what the viewer must understand before the next cut. Write a beat sheet with time, spoken phrase, visible evidence, acting, camera, light, caption and sound cue. Mark the time of the stressed word and the frame when its meaning becomes clear. Keep factual research separate from illustrative staging.
+
+## Block style reels
+
+When the user selects block mode, read docs/block-mode.md in the kit. Keep the cinematic Blender workflow available for other requests. Use the approved single narrator for dialogue as well as narration. Lock English character names, clothing, props and locations in the screenplay before compiling the cast.
+
+Use the pinned roblox-style-video director, compile local3d boards, check drift, inspect the story arc and render native turnaround sheets. Use --shots-only for boards. For full native delivery, choose ultra for 720×1280 source plates and 24 fps. For custom animated prop work use the Sunday Price adapter as a starting point. Its camera timing and block performances are scene-specific. The upstream Blender option generates stills for director episodes.
+
+Time every cut against the recorded voice. Compare the director’s actual duration with the target. If the director shortens the film, build an explicit timeline for the approved story. A still fallback in the assembler can mask missing animation. Check the plan before encoding. Review the first ten seconds and each prop transfer, keep captions off clues, and run the final audio, motion, framing and caption checks.
 
 ## Reel delivery rules
 
@@ -66,7 +83,7 @@ Locate the [cinematic-reels-kit](https://github.com/AshwathBajaj/cinematic-reels
 ## Place text and sound
 
 - Center short yellow bold captions with dark edging around 62–70% down the picture. Use one semantic group, often 1–5 words. Change at the spoken phrase, preserving pauses. Shift above hands, faces, critical props and platform controls. Place a brief dark location/date label high against clear sky when needed.
-- Keep separate tracks for narration, character lines, ambience, spot effects and original or licensed score. Use a close, clear narrator over a quieter continuous bed. Let ambience bridge picture cuts. Lower the bed under consonants and leave space for a character reply.
+- Keep narration and quoted dialogue together on one voice track. Keep ambience, spot effects and any authorized score on separate tracks. Use a close, clear narrator over a quieter continuous bed. Let ambience bridge picture cuts. Lower the bed under consonants and leave space for a character reply.
 - Align a contact sound to the first contact frame. Lead a whip with a short air movement and end it at the landing. Use small ticks for a graphic reveal, splashes for strokes, cloth for a turn, or a distant crowd for scale. Choose only cues that add information. Keep the score moving underneath instead of restarting it on every edit.
 - Check on a phone speaker and in mono. Listen for dialogue buried by impacts, abrupt ambience gaps, and competing voices. Use only authorized audio. If narration is pending, provide a timed script and keep the voice track empty.
 

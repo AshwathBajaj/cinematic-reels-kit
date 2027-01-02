@@ -1,0 +1,57 @@
+TITLE: Sunday Price
+TONE: drama TARGET: 85 QUALITY: ultra
+PROP vial "Memory 4471": cylinder 0.14x0.24 neon cyan | cylinder 0.08x0.05 @0,0.26,0 gold
+PROP tea "Tea": cylinder 0.2x0.22 cream | cylinder 0.18x0.015 @0,0.225,0 brown
+PROP envelope "Pension": box 0.32x0.19x0.02 cream
+PROP counter "Oak": box 2.9x0.79x0.55 wood #543449 | box 3x0.06x0.62 @0,0.82,0 #b87b60
+PROP shelf "Bottles": box 2.9x0.08x0.31 #2c5d88 | cylinder 0.12x0.26 @0,0.2,0 neon cyan
+SET shop: base=none sky=#143754,#2979ac floor=wood_planks:#384c6e,#253456 wall=#193752,#224562
+PLACE counter @0,0,0.82 id=desk set=shop
+PLACE shelf @0,1.7,-1.3 set=shop
+SET booth: base=none sky=#221341,#594d83 floor=wood_planks:#42294d,#403244 wall=#472751,#732452
+SET kitchen: base=none sky=#ffe4b2,#e99969 floor=wood_planks:#99684f,#77462f wall=#ffe3bc,#d5ad7a
+SET home: base=none sky=#b9dddf,#f4f1e8 floor=wood_planks:#cc9879,#bd9065 wall=#d6ded3,#ddeae3
+CAST: nora=clerk:Nora:smile:shirt=#18888d:pants=navy:hair=brown, hale=grandpa:Mr Hale:deadpan:shirt=#d89225:pants=#5f6273, edith=grandma:Edith:smile:shirt=#bc94dc:pants=cream, crane=ceo:Mr Crane:deadpan
+
+## SCENE shop | Memory exchange | nora:left crane:right hale:offscreen edith:offscreen
+[establish]
+nora: We buy memories. (calm)
+[insert desk]
+[enter hale offscreen_right->right walk]
+[give hale envelope]
+[reaction nora shocked]
+[give nora vial]
+nora: How long do you get to keep it?
+hale: Just till midnight. (sad)
+
+## SCENE booth | Two teas | hale:center
+[give hale tea]
+[reaction hale grin]
+
+## SCENE shop | Closed | nora:center
+[give nora vial]
+[realize nora shocked]
+nora: I expected a funeral.
+
+## SCENE kitchen | Sunday | hale:left edith:right
+[establish]
+[give hale tea]
+[reaction edith grin]
+
+## SCENE home | Next Sunday | hale:left edith:right
+[establish]
+[give edith tea]
+edith: Have you told me this before?
+hale: Every Sunday.
+edith: Then tell me again. (happy)
+
+## SCENE shop | Pay what you can | nora:left hale:right
+[insert desk]
+[give nora envelope]
+[reaction hale smile]
+
+## SCENE home | Three cups | nora:left edith:center hale:right
+[establish]
+[give nora tea]
+hale: Come sit with us.
+[reaction nora smile]

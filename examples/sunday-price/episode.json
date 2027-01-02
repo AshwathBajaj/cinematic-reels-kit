@@ -1,0 +1,2505 @@
+{
+  "slug": "sunday_price",
+  "titleZh": "Sunday Price",
+  "titleEn": "Sunday Price",
+  "tone": "drama target: 85 quality: ultra",
+  "quality": "ultra",
+  "fps": 24,
+  "captions": "zh+en",
+  "look": {
+    "grade": "pop",
+    "vignette": 0.16
+  },
+  "audio": {
+    "mood": "comedy"
+  },
+  "durationSeconds": 73.09,
+  "rig": "r6",
+  "backdrop": "shop",
+  "cast": [
+    {
+      "id": "nora",
+      "theme3d": "clerk",
+      "name": "Nora",
+      "face": "smile",
+      "colors": {
+        "shirt": "#18888d",
+        "pants": "navy",
+        "hair": "brown"
+      }
+    },
+    {
+      "id": "hale",
+      "theme3d": "grandpa",
+      "name": "Mr Hale",
+      "face": "deadpan",
+      "colors": {
+        "shirt": "#d89225",
+        "pants": "#5f6273"
+      }
+    },
+    {
+      "id": "edith",
+      "theme3d": "grandma",
+      "name": "Edith",
+      "face": "smile",
+      "colors": {
+        "shirt": "#bc94dc",
+        "pants": "cream"
+      }
+    },
+    {
+      "id": "crane",
+      "theme3d": "ceo",
+      "name": "Mr Crane",
+      "face": "deadpan"
+    }
+  ],
+  "assets": {
+    "vial": {
+      "description": "Memory 4471",
+      "descriptionZh": "Memory 4471",
+      "parts": [
+        {
+          "shape": "cylinder",
+          "size": [
+            0.14,
+            0.24
+          ],
+          "material": "neon",
+          "color": "cyan"
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.08,
+            0.05
+          ],
+          "at": [
+            0,
+            0.26,
+            0
+          ],
+          "color": "gold"
+        }
+      ]
+    },
+    "tea": {
+      "description": "Tea",
+      "descriptionZh": "Tea",
+      "parts": [
+        {
+          "shape": "cylinder",
+          "size": [
+            0.2,
+            0.22
+          ],
+          "color": "cream"
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.18,
+            0.015
+          ],
+          "at": [
+            0,
+            0.225,
+            0
+          ],
+          "color": "brown"
+        }
+      ]
+    },
+    "envelope": {
+      "description": "Pension",
+      "descriptionZh": "Pension",
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.32,
+            0.19,
+            0.02
+          ],
+          "color": "cream"
+        }
+      ]
+    },
+    "counter": {
+      "description": "Oak",
+      "descriptionZh": "Oak",
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            2.9,
+            0.79,
+            0.55
+          ],
+          "material": "wood",
+          "color": "#543449"
+        },
+        {
+          "shape": "box",
+          "size": [
+            3,
+            0.06,
+            0.62
+          ],
+          "at": [
+            0,
+            0.82,
+            0
+          ],
+          "color": "#b87b60"
+        }
+      ]
+    },
+    "shelf": {
+      "description": "Bottles",
+      "descriptionZh": "Bottles",
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            2.9,
+            0.08,
+            0.31
+          ],
+          "color": "#2c5d88"
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.12,
+            0.26
+          ],
+          "at": [
+            0,
+            0.2,
+            0
+          ],
+          "material": "neon",
+          "color": "cyan"
+        }
+      ]
+    }
+  },
+  "backdrops": {
+    "shop": {
+      "base": "none",
+      "sky": [
+        "#143754",
+        "#2979ac"
+      ],
+      "floor": {
+        "style": "wood_planks",
+        "colors": [
+          "#384c6e",
+          "#253456"
+        ]
+      },
+      "wall": {
+        "color": "#193752",
+        "pattern": "stripes",
+        "color2": "#224562",
+        "patternScale": 0.3
+      },
+      "parts": [
+        {
+          "asset": "counter",
+          "pos": [
+            0,
+            0,
+            0.82
+          ],
+          "id": "desk"
+        },
+        {
+          "asset": "shelf",
+          "pos": [
+            0,
+            1.7,
+            -1.3
+          ]
+        }
+      ]
+    },
+    "booth": {
+      "base": "none",
+      "sky": [
+        "#221341",
+        "#594d83"
+      ],
+      "floor": {
+        "style": "wood_planks",
+        "colors": [
+          "#42294d",
+          "#403244"
+        ]
+      },
+      "wall": {
+        "color": "#472751",
+        "pattern": "stripes",
+        "color2": "#732452",
+        "patternScale": 0.3
+      },
+      "parts": []
+    },
+    "kitchen": {
+      "base": "none",
+      "sky": [
+        "#ffe4b2",
+        "#e99969"
+      ],
+      "floor": {
+        "style": "wood_planks",
+        "colors": [
+          "#99684f",
+          "#77462f"
+        ]
+      },
+      "wall": {
+        "color": "#ffe3bc",
+        "pattern": "stripes",
+        "color2": "#d5ad7a",
+        "patternScale": 0.3
+      },
+      "parts": []
+    },
+    "home": {
+      "base": "none",
+      "sky": [
+        "#b9dddf",
+        "#f4f1e8"
+      ],
+      "floor": {
+        "style": "wood_planks",
+        "colors": [
+          "#cc9879",
+          "#bd9065"
+        ]
+      },
+      "wall": {
+        "color": "#d6ded3",
+        "pattern": "stripes",
+        "color2": "#ddeae3",
+        "patternScale": 0.3
+      },
+      "parts": []
+    }
+  },
+  "stageTargets": [],
+  "shots": [
+    {
+      "id": "shot_01",
+      "scene": 1,
+      "beat": "establish",
+      "role": "Establish / 建立镜头",
+      "backdrop": "shop",
+      "grade": "pop",
+      "durationSec": 2.9,
+      "camera": {
+        "size": "ws",
+        "move": "crane_down",
+        "lens": 24,
+        "intensity": 0.8
+      },
+      "actors": [
+        {
+          "castId": "nora",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "crane"
+          }
+        },
+        {
+          "castId": "crane",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "nora"
+          }
+        }
+      ],
+      "actionEn": "shop is introduced with Nora, Mr Crane in place",
+      "actionZh": "交代「Memory exchange」与Nora、Mr Crane的站位",
+      "music": {
+        "energy": 0.55
+      },
+      "titleCard": {
+        "zh": "Memory exchange",
+        "en": ""
+      },
+      "cameraEn": "wide shot, eye-level, 24mm lens, crane down into the scene",
+      "cameraZh": "远景/全景，平视，24mm，升降机下降入场",
+      "beatIntent": "shop is introduced with Nora, Mr Crane in place",
+      "beatIntentZh": "交代「Memory exchange」与Nora、Mr Crane的站位",
+      "audienceRead": "Where we are and who is here",
+      "audienceReadZh": "交代地点与在场人物",
+      "performance": {
+        "gazeTarget": "crane",
+        "reactionCause": "the scene opens",
+        "reactionCauseZh": "场景开场"
+      }
+    },
+    {
+      "id": "shot_02",
+      "scene": 1,
+      "beat": "line",
+      "role": "Dialogue / 台词",
+      "backdrop": "shop",
+      "grade": "pop",
+      "durationSec": 2.26,
+      "camera": {
+        "size": "ms",
+        "subject": [
+          "nora",
+          "crane"
+        ],
+        "move": "static",
+        "intensity": 0.5,
+        "handheld": 0.08
+      },
+      "actors": [
+        {
+          "castId": "nora",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "crane"
+          }
+        },
+        {
+          "castId": "crane",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "nora"
+          }
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "nora",
+          "zh": "We buy memories.",
+          "en": "We buy memories.",
+          "emotion": "calm"
+        }
+      ],
+      "actionEn": "Nora makes a small open-hand gesture toward Mr Crane, delivering \"We buy memories.\"",
+      "actionZh": "Nora朝对方做了个平静的摊手动作，面向Mr Crane，说出「We buy memories.」",
+      "beatIntent": "Nora says \"We buy memories.\" (calm)",
+      "audienceRead": "Nora is calm",
+      "cameraEn": "medium shot, eye-level, 35mm lens, locked-off static camera, subtle handheld drift",
+      "cameraZh": "中景，平视，35mm，固定机位，轻微手持晃动",
+      "beatIntentZh": "Nora说「We buy memories.」",
+      "audienceReadZh": "Nora（calm）在说话",
+      "performance": {
+        "gazeTarget": "crane",
+        "reactionCause": "shop is introduced with Nora, Mr Crane in place",
+        "reactionCauseZh": "交代「Memory exchange」与Nora、Mr Crane的站位"
+      },
+      "music": {
+        "energy": 0.75
+      }
+    },
+    {
+      "id": "shot_03",
+      "scene": 1,
+      "beat": "insert",
+      "role": "Insert / 道具特写",
+      "backdrop": "shop",
+      "grade": "pop",
+      "durationSec": 1.81,
+      "camera": {
+        "size": "insert",
+        "subject": "desk",
+        "move": "push_in",
+        "intensity": 0.4,
+        "lens": 55
+      },
+      "actors": [
+        {
+          "castId": "nora",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "crane"
+          }
+        },
+        {
+          "castId": "crane",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "nora"
+          }
+        }
+      ],
+      "actionEn": "detail of desk",
+      "actionZh": "desk细节特写",
+      "cameraEn": "insert detail shot, eye-level, 55mm lens, slow dolly push-in",
+      "cameraZh": "道具插入特写，平视，55mm，缓慢推近",
+      "beatIntent": "detail of desk",
+      "beatIntentZh": "desk细节特写",
+      "audienceRead": "This object matters next",
+      "audienceReadZh": "这个东西接下来很关键",
+      "performance": {
+        "gazeTarget": "crane",
+        "reactionCause": "Nora says \"We buy memories.\" (calm)",
+        "reactionCauseZh": "Nora说「We buy memories.」"
+      },
+      "music": {
+        "energy": 0.45
+      }
+    },
+    {
+      "id": "shot_04",
+      "scene": 1,
+      "beat": "enter",
+      "role": "Entrance / 入场",
+      "backdrop": "shop",
+      "grade": "pop",
+      "durationSec": 3.62,
+      "camera": {
+        "size": "fs",
+        "subject": "hale",
+        "move": "truck_left",
+        "lens": 28,
+        "handheld": 0.1
+      },
+      "actors": [
+        {
+          "castId": "nora",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "hale"
+          }
+        },
+        {
+          "castId": "crane",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "hale"
+          }
+        },
+        {
+          "castId": "hale",
+          "yaw": -0.9,
+          "pose": "walk",
+          "expression": "deadpan",
+          "fromPos": [
+            2.5,
+            0,
+            0.05
+          ],
+          "toPos": [
+            0.54,
+            0,
+            0.55
+          ],
+          "gaze": {
+            "targetId": "nora"
+          }
+        }
+      ],
+      "actionEn": "Mr Hale walks into frame",
+      "actionZh": "Mr Hale入场（walk）",
+      "cameraEn": "full shot, eye-level, 28mm lens, lateral truck left, subtle handheld drift",
+      "cameraZh": "全身景，平视，28mm，横移向左，轻微手持晃动",
+      "beatIntent": "Mr Hale walks into frame",
+      "beatIntentZh": "Mr Hale入场（walk）",
+      "audienceRead": "Mr Hale arrives",
+      "audienceReadZh": "Mr Hale登场",
+      "performance": {
+        "gazeTarget": "nora",
+        "reactionCause": "detail of desk",
+        "reactionCauseZh": "desk细节特写"
+      },
+      "music": {
+        "energy": 0.45
+      }
+    },
+    {
+      "id": "shot_05",
+      "scene": 1,
+      "beat": "give",
+      "role": "Prop / 道具",
+      "backdrop": "shop",
+      "grade": "pop",
+      "durationSec": 2.26,
+      "camera": {
+        "size": "ms",
+        "subject": [
+          "hale",
+          "hale:hand_r"
+        ],
+        "move": "push_in",
+        "intensity": 0.45,
+        "handheld": 0.08
+      },
+      "actors": [
+        {
+          "castId": "nora",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "hale"
+          }
+        },
+        {
+          "castId": "crane",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "hale"
+          }
+        },
+        {
+          "castId": "hale",
+          "pos": [
+            0.54,
+            0,
+            0.55
+          ],
+          "yaw": 0,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "crane"
+          },
+          "handPropR": "envelope"
+        }
+      ],
+      "interaction": {
+        "actorId": "hale",
+        "hand": "right",
+        "propId": "envelope",
+        "intent": "present",
+        "contact": "flush-flat",
+        "visibility": "camera-facing"
+      },
+      "actionEn": "Mr Hale holds up the Pension",
+      "actionZh": "Mr Hale亮出Pension",
+      "cameraEn": "medium shot, eye-level, 35mm lens, slow dolly push-in, subtle handheld drift",
+      "cameraZh": "中景，平视，35mm，缓慢推近，轻微手持晃动",
+      "beatIntent": "Mr Hale holds up the Pension",
+      "beatIntentZh": "Mr Hale亮出Pension",
+      "audienceRead": "Mr Hale in the moment",
+      "audienceReadZh": "Mr Hale的瞬间",
+      "performance": {
+        "gazeTarget": "crane",
+        "reactionCause": "Mr Hale walks into frame",
+        "reactionCauseZh": "Mr Hale入场（walk）"
+      },
+      "music": {
+        "energy": 0.45
+      }
+    },
+    {
+      "id": "shot_06",
+      "scene": 1,
+      "beat": "reaction",
+      "role": "Reaction / 反应",
+      "backdrop": "shop",
+      "grade": "pop",
+      "durationSec": 2.41,
+      "camera": {
+        "size": "cu",
+        "subject": "nora",
+        "side": "right",
+        "move": "push_in",
+        "intensity": 0.6
+      },
+      "actors": [
+        {
+          "castId": "nora",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "expressionTo": "shocked",
+          "expressionAt": 0.25,
+          "brows": "raised",
+          "gaze": {
+            "targetId": "hale"
+          }
+        },
+        {
+          "castId": "crane",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "hale"
+          }
+        },
+        {
+          "castId": "hale",
+          "pos": [
+            0.54,
+            0,
+            0.55
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "crane"
+          },
+          "handPropR": "envelope",
+          "interaction": {
+            "hand": "right",
+            "propId": "envelope",
+            "intent": "hold",
+            "contact": "grip",
+            "visibility": "camera-facing"
+          }
+        }
+      ],
+      "actionEn": "Nora's face turns shocked in response to Mr Hale holds up the Pension",
+      "actionZh": "Nora听到/看到「Mr Hale亮出Pension」，表情变为shocked",
+      "music": {
+        "energy": 0.45
+      },
+      "cameraEn": "close-up, eye-level, 60mm lens, slow dolly push-in",
+      "cameraZh": "近景特写，平视，60mm，缓慢推近",
+      "beatIntent": "Nora's face turns shocked in response to Mr Hale holds up the Pension",
+      "beatIntentZh": "Nora听到/看到「Mr Hale亮出Pension」，表情变为shocked",
+      "audienceRead": "How that landed on Nora",
+      "audienceReadZh": "Nora对此的反应",
+      "performance": {
+        "gazeTarget": "hale",
+        "reactionCause": "Mr Hale holds up the Pension",
+        "reactionCauseZh": "Mr Hale亮出Pension"
+      }
+    },
+    {
+      "id": "shot_07",
+      "scene": 1,
+      "beat": "give",
+      "role": "Prop / 道具",
+      "backdrop": "shop",
+      "grade": "pop",
+      "durationSec": 2.26,
+      "camera": {
+        "size": "ms",
+        "subject": [
+          "nora",
+          "nora:hand_r"
+        ],
+        "move": "push_in",
+        "intensity": 0.45,
+        "handheld": 0.08
+      },
+      "actors": [
+        {
+          "castId": "nora",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0,
+          "pose": "idle",
+          "expression": "shocked",
+          "brows": "raised",
+          "gaze": {
+            "targetId": "hale"
+          },
+          "handPropR": "vial"
+        },
+        {
+          "castId": "crane",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "hale"
+          }
+        },
+        {
+          "castId": "hale",
+          "pos": [
+            0.54,
+            0,
+            0.55
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "crane"
+          },
+          "handPropR": "envelope",
+          "interaction": {
+            "hand": "right",
+            "propId": "envelope",
+            "intent": "hold",
+            "contact": "grip",
+            "visibility": "camera-facing"
+          }
+        }
+      ],
+      "interaction": {
+        "actorId": "nora",
+        "hand": "right",
+        "propId": "vial",
+        "intent": "present",
+        "contact": "flush-flat",
+        "visibility": "camera-facing"
+      },
+      "actionEn": "Nora holds up the Memory 4471",
+      "actionZh": "Nora亮出Memory 4471",
+      "cameraEn": "medium shot, eye-level, 35mm lens, slow dolly push-in, subtle handheld drift",
+      "cameraZh": "中景，平视，35mm，缓慢推近，轻微手持晃动",
+      "beatIntent": "Nora holds up the Memory 4471",
+      "beatIntentZh": "Nora亮出Memory 4471",
+      "audienceRead": "Nora in the moment",
+      "audienceReadZh": "Nora的瞬间",
+      "performance": {
+        "gazeTarget": "hale",
+        "reactionCause": "Nora's face turns shocked in response to Mr Hale holds up the Pension",
+        "reactionCauseZh": "Nora听到/看到「Mr Hale亮出Pension」，表情变为sho…"
+      },
+      "music": {
+        "energy": 0.45
+      }
+    },
+    {
+      "id": "shot_08",
+      "scene": 1,
+      "beat": "line",
+      "role": "Dialogue / 台词",
+      "backdrop": "shop",
+      "grade": "pop",
+      "durationSec": 4.56,
+      "camera": {
+        "size": "ms",
+        "subject": [
+          "nora",
+          "hale"
+        ],
+        "move": "push_in",
+        "intensity": 0.5,
+        "handheld": 0.08
+      },
+      "actors": [
+        {
+          "castId": "nora",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "shocked",
+          "brows": "raised",
+          "gaze": {
+            "targetId": "hale"
+          },
+          "handPropR": "vial",
+          "interaction": {
+            "hand": "right",
+            "propId": "vial",
+            "intent": "hold",
+            "contact": "grip",
+            "visibility": "camera-facing"
+          }
+        },
+        {
+          "castId": "crane",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "hale"
+          }
+        },
+        {
+          "castId": "hale",
+          "pos": [
+            0.54,
+            0,
+            0.55
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "nora"
+          },
+          "handPropR": "envelope",
+          "interaction": {
+            "hand": "right",
+            "propId": "envelope",
+            "intent": "hold",
+            "contact": "grip",
+            "visibility": "camera-facing"
+          }
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "nora",
+          "zh": "How long do you get to keep it?",
+          "en": "How long do you get to keep it?",
+          "emotion": ""
+        }
+      ],
+      "actionEn": "Nora faces Mr Hale, delivering \"How long do you get to keep i…\"",
+      "actionZh": "Nora面向Mr Hale，说出「How long do you…」",
+      "beatIntent": "Nora says \"How long do you get to keep it?\"",
+      "audienceRead": "Nora is talking",
+      "cameraEn": "medium shot, eye-level, 35mm lens, slow dolly push-in, subtle handheld drift",
+      "cameraZh": "中景，平视，35mm，缓慢推近，轻微手持晃动",
+      "beatIntentZh": "Nora说「How long do you get to …」",
+      "audienceReadZh": "Nora在说话",
+      "performance": {
+        "gazeTarget": "hale",
+        "reactionCause": "Nora holds up the Memory 4471",
+        "reactionCauseZh": "Nora亮出Memory 4471"
+      },
+      "music": {
+        "energy": 0.45
+      }
+    },
+    {
+      "id": "shot_09",
+      "scene": 1,
+      "beat": "line",
+      "role": "Dialogue / 台词",
+      "backdrop": "shop",
+      "grade": "pop",
+      "durationSec": 2.35,
+      "camera": {
+        "size": "mcu",
+        "subject": "hale",
+        "ots": "nora",
+        "move": "static",
+        "handheld": 0.1
+      },
+      "actors": [
+        {
+          "castId": "nora",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "shocked",
+          "brows": "raised",
+          "gaze": {
+            "targetId": "hale"
+          },
+          "handPropR": "vial",
+          "interaction": {
+            "hand": "right",
+            "propId": "vial",
+            "intent": "hold",
+            "contact": "grip",
+            "visibility": "camera-facing"
+          }
+        },
+        {
+          "castId": "crane",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "hale"
+          }
+        },
+        {
+          "castId": "hale",
+          "pos": [
+            0.54,
+            0,
+            0.55
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "tears",
+          "brows": "worried",
+          "gaze": {
+            "targetId": "crane"
+          },
+          "handPropR": "envelope",
+          "interaction": {
+            "hand": "right",
+            "propId": "envelope",
+            "intent": "hold",
+            "contact": "grip",
+            "visibility": "camera-facing"
+          }
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "hale",
+          "zh": "Just till midnight.",
+          "en": "Just till midnight.",
+          "emotion": "sad"
+        }
+      ],
+      "actionEn": "Mr Hale slumps the shoulders and looks pleadingly at Nora, delivering \"Just till midnight.\"",
+      "actionZh": "Mr Hale肩膀垮下，可怜巴巴地看着Nora，说出「Just till midni…」",
+      "beatIntent": "Mr Hale says \"Just till midnight.\" (sad)",
+      "audienceRead": "Mr Hale is sad",
+      "cameraEn": "medium close-up, eye-level, 45mm lens, locked-off static camera, over nora's shoulder, subtle handheld drift",
+      "cameraZh": "中近景，平视，45mm，固定机位，越过nora肩膀，轻微手持晃动",
+      "beatIntentZh": "Mr Hale说「Just till midnight.」",
+      "audienceReadZh": "Mr Hale（sad）在说话",
+      "performance": {
+        "gazeTarget": "crane",
+        "reactionCause": "Nora says \"How long do you get to keep it?\"",
+        "reactionCauseZh": "Nora说「How long do you get to …」"
+      },
+      "music": {
+        "energy": 0.5
+      }
+    },
+    {
+      "id": "shot_10",
+      "scene": 2,
+      "beat": "give",
+      "role": "Prop / 道具",
+      "backdrop": "booth",
+      "grade": "pop",
+      "durationSec": 2.15,
+      "camera": {
+        "size": "ms",
+        "subject": [
+          "hale",
+          "hale:hand_r"
+        ],
+        "move": "push_in",
+        "intensity": 0.45,
+        "handheld": 0.08
+      },
+      "actors": [
+        {
+          "castId": "hale",
+          "pos": [
+            0,
+            0,
+            0.1
+          ],
+          "yaw": 0,
+          "pose": "idle",
+          "expression": "deadpan",
+          "handPropR": "tea"
+        }
+      ],
+      "interaction": {
+        "actorId": "hale",
+        "hand": "right",
+        "propId": "tea",
+        "intent": "present",
+        "contact": "flush-flat",
+        "visibility": "camera-facing"
+      },
+      "actionEn": "Mr Hale holds up the Tea",
+      "actionZh": "Mr Hale亮出Tea",
+      "transitionIn": "whip_right",
+      "titleCard": {
+        "zh": "Two teas",
+        "en": ""
+      },
+      "cameraEn": "medium shot, eye-level, 35mm lens, slow dolly push-in, subtle handheld drift",
+      "cameraZh": "中景，平视，35mm，缓慢推近，轻微手持晃动",
+      "beatIntent": "Mr Hale holds up the Tea",
+      "beatIntentZh": "Mr Hale亮出Tea",
+      "audienceRead": "Mr Hale in the moment",
+      "audienceReadZh": "Mr Hale的瞬间",
+      "performance": {
+        "gazeTarget": "camera",
+        "reactionCause": "Mr Hale says \"Just till midnight.\" (sad)",
+        "reactionCauseZh": "Mr Hale说「Just till midnight.」"
+      },
+      "music": {
+        "energy": 0.53
+      }
+    },
+    {
+      "id": "shot_11",
+      "scene": 2,
+      "beat": "reaction",
+      "role": "Reaction / 反应",
+      "backdrop": "booth",
+      "grade": "pop",
+      "durationSec": 2.27,
+      "camera": {
+        "size": "cu",
+        "subject": "hale",
+        "side": "right",
+        "move": "push_in",
+        "intensity": 0.6
+      },
+      "actors": [
+        {
+          "castId": "hale",
+          "pos": [
+            0,
+            0,
+            0.1
+          ],
+          "yaw": -0.15,
+          "pose": "idle",
+          "expression": "deadpan",
+          "expressionTo": "grin",
+          "expressionAt": 0.25,
+          "handPropR": "tea",
+          "interaction": {
+            "hand": "right",
+            "propId": "tea",
+            "intent": "hold",
+            "contact": "grip",
+            "visibility": "camera-facing"
+          }
+        }
+      ],
+      "actionEn": "Mr Hale's face turns grin in response to Mr Hale holds up the Tea",
+      "actionZh": "Mr Hale听到/看到「Mr Hale亮出Tea」，表情变为grin",
+      "music": {
+        "energy": 0.55
+      },
+      "cameraEn": "close-up, eye-level, 60mm lens, slow dolly push-in",
+      "cameraZh": "近景特写，平视，60mm，缓慢推近",
+      "beatIntent": "Mr Hale's face turns grin in response to Mr Hale holds up the Tea",
+      "beatIntentZh": "Mr Hale听到/看到「Mr Hale亮出Tea」，表情变为grin",
+      "audienceRead": "How that landed on Mr Hale",
+      "audienceReadZh": "Mr Hale对此的反应",
+      "performance": {
+        "gazeTarget": "camera",
+        "reactionCause": "Mr Hale holds up the Tea",
+        "reactionCauseZh": "Mr Hale亮出Tea"
+      }
+    },
+    {
+      "id": "shot_12",
+      "scene": 3,
+      "beat": "give",
+      "role": "Prop / 道具",
+      "backdrop": "shop",
+      "grade": "pop",
+      "durationSec": 2.1,
+      "camera": {
+        "size": "ms",
+        "subject": [
+          "nora",
+          "nora:hand_r"
+        ],
+        "move": "push_in",
+        "intensity": 0.45,
+        "handheld": 0.08
+      },
+      "actors": [
+        {
+          "castId": "nora",
+          "pos": [
+            0,
+            0,
+            0.1
+          ],
+          "yaw": 0,
+          "pose": "idle",
+          "expression": "smile",
+          "handPropR": "vial"
+        }
+      ],
+      "interaction": {
+        "actorId": "nora",
+        "hand": "right",
+        "propId": "vial",
+        "intent": "present",
+        "contact": "flush-flat",
+        "visibility": "camera-facing"
+      },
+      "actionEn": "Nora holds up the Memory 4471 (seen again)",
+      "actionZh": "Nora亮出Memory 4471（再次出现）",
+      "transitionIn": "whip_right",
+      "titleCard": {
+        "zh": "Closed",
+        "en": ""
+      },
+      "cameraEn": "medium shot, eye-level, 35mm lens, slow dolly push-in, subtle handheld drift",
+      "cameraZh": "中景，平视，35mm，缓慢推近，轻微手持晃动",
+      "beatIntent": "Nora holds up the Memory 4471",
+      "beatIntentZh": "Nora亮出Memory 4471",
+      "audienceRead": "Nora in the moment",
+      "audienceReadZh": "Nora的瞬间",
+      "performance": {
+        "gazeTarget": "camera",
+        "reactionCause": "Mr Hale's face turns grin in response to Mr Hale holds up the Tea",
+        "reactionCauseZh": "Mr Hale听到/看到「Mr Hale亮出Tea」，表情变为grin"
+      },
+      "music": {
+        "energy": 0.58
+      }
+    },
+    {
+      "id": "shot_13",
+      "scene": 3,
+      "beat": "realize",
+      "role": "Realization / 意识到",
+      "backdrop": "shop",
+      "grade": "pop",
+      "durationSec": 2.75,
+      "camera": {
+        "size": "cu",
+        "subject": "nora",
+        "move": "push_in",
+        "intensity": 0.7,
+        "side": "right"
+      },
+      "actors": [
+        {
+          "castId": "nora",
+          "pos": [
+            0,
+            0,
+            0.1
+          ],
+          "yaw": -0.15,
+          "pose": "idle",
+          "expression": "smile",
+          "expressionTo": "shocked",
+          "expressionAt": 0.45,
+          "brows": "raised",
+          "handPropR": "vial",
+          "interaction": {
+            "hand": "right",
+            "propId": "vial",
+            "intent": "hold",
+            "contact": "grip",
+            "visibility": "camera-facing"
+          }
+        }
+      ],
+      "actionEn": "Nora freezes, realizing what Nora holds up the Memory 4471 means",
+      "actionZh": "Nora愣住，意识到「Nora亮出Memory 4471」意味着什么",
+      "music": {
+        "cue": "drop",
+        "energy": 0.6
+      },
+      "cameraEn": "close-up, eye-level, 60mm lens, slow dolly push-in",
+      "cameraZh": "近景特写，平视，60mm，缓慢推近",
+      "beatIntent": "Nora freezes, realizing what Nora holds up the Memory 4471 means",
+      "beatIntentZh": "Nora愣住，意识到「Nora亮出Memory 4471」意味着什么",
+      "audienceRead": "Nora just figured it out",
+      "audienceReadZh": "Nora突然明白了",
+      "performance": {
+        "gazeTarget": "camera",
+        "reactionCause": "Nora holds up the Memory 4471",
+        "reactionCauseZh": "Nora亮出Memory 4471"
+      }
+    },
+    {
+      "id": "shot_14",
+      "scene": 3,
+      "beat": "line",
+      "role": "Dialogue / 台词",
+      "backdrop": "shop",
+      "grade": "pop",
+      "durationSec": 2.68,
+      "camera": {
+        "size": "mws",
+        "subject": "nora",
+        "side": "left",
+        "move": "static",
+        "intensity": 0.5,
+        "handheld": 0.12
+      },
+      "actors": [
+        {
+          "castId": "nora",
+          "pos": [
+            0,
+            0,
+            0.1
+          ],
+          "yaw": -0.15,
+          "pose": "idle",
+          "expression": "shocked",
+          "handPropR": "vial",
+          "interaction": {
+            "hand": "right",
+            "propId": "vial",
+            "intent": "hold",
+            "contact": "grip",
+            "visibility": "camera-facing"
+          }
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "nora",
+          "zh": "I expected a funeral.",
+          "en": "I expected a funeral.",
+          "emotion": ""
+        }
+      ],
+      "actionEn": "Nora faces the camera, delivering \"I expected a funeral.\"",
+      "actionZh": "Nora面向镜头，说出「I expected a fu…」",
+      "beatIntent": "Nora says \"I expected a funeral.\"",
+      "audienceRead": "Nora is talking",
+      "cameraEn": "medium wide (cowboy) shot, eye-level, 32mm lens, locked-off static camera, subtle handheld drift",
+      "cameraZh": "中远景，平视，32mm，固定机位，轻微手持晃动",
+      "beatIntentZh": "Nora说「I expected a funeral.」",
+      "audienceReadZh": "Nora在说话",
+      "performance": {
+        "gazeTarget": "camera",
+        "reactionCause": "Nora freezes, realizing what Nora holds up the Memory 4471 means",
+        "reactionCauseZh": "Nora愣住，意识到「Nora亮出Memory 4471」意味着什么"
+      },
+      "music": {
+        "energy": 0.63
+      }
+    },
+    {
+      "id": "shot_15",
+      "scene": 4,
+      "beat": "establish",
+      "role": "Establish / 建立镜头",
+      "backdrop": "kitchen",
+      "grade": "pop",
+      "durationSec": 3.49,
+      "camera": {
+        "size": "ws",
+        "move": "truck_right",
+        "lens": 24,
+        "intensity": 0.8
+      },
+      "actors": [
+        {
+          "castId": "hale",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "edith"
+          }
+        },
+        {
+          "castId": "edith",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "hale"
+          }
+        }
+      ],
+      "actionEn": "kitchen is introduced with Mr Hale, Edith in place",
+      "actionZh": "交代「Sunday」与Mr Hale、Edith的站位",
+      "music": {
+        "energy": 0.45
+      },
+      "transitionIn": "whip_right",
+      "titleCard": {
+        "zh": "Sunday",
+        "en": ""
+      },
+      "cameraEn": "wide shot, eye-level, 24mm lens, lateral truck right",
+      "cameraZh": "远景/全景，平视，24mm，横移向右",
+      "beatIntent": "kitchen is introduced with Mr Hale, Edith in place",
+      "beatIntentZh": "交代「Sunday」与Mr Hale、Edith的站位",
+      "audienceRead": "Where we are and who is here",
+      "audienceReadZh": "交代地点与在场人物",
+      "performance": {
+        "gazeTarget": "edith",
+        "reactionCause": "Nora says \"I expected a funeral.\"",
+        "reactionCauseZh": "Nora说「I expected a funeral.」"
+      }
+    },
+    {
+      "id": "shot_16",
+      "scene": 4,
+      "beat": "give",
+      "role": "Prop / 道具",
+      "backdrop": "kitchen",
+      "grade": "pop",
+      "durationSec": 1.97,
+      "camera": {
+        "size": "ms",
+        "subject": [
+          "hale",
+          "hale:hand_r"
+        ],
+        "move": "push_in",
+        "intensity": 0.45,
+        "handheld": 0.08
+      },
+      "actors": [
+        {
+          "castId": "hale",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "edith"
+          },
+          "handPropR": "tea"
+        },
+        {
+          "castId": "edith",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "hale"
+          }
+        }
+      ],
+      "interaction": {
+        "actorId": "hale",
+        "hand": "right",
+        "propId": "tea",
+        "intent": "present",
+        "contact": "flush-flat",
+        "visibility": "camera-facing"
+      },
+      "actionEn": "Mr Hale holds up the Tea (seen again)",
+      "actionZh": "Mr Hale亮出Tea（再次出现）",
+      "cameraEn": "medium shot, eye-level, 35mm lens, slow dolly push-in, subtle handheld drift",
+      "cameraZh": "中景，平视，35mm，缓慢推近，轻微手持晃动",
+      "beatIntent": "Mr Hale holds up the Tea",
+      "beatIntentZh": "Mr Hale亮出Tea",
+      "audienceRead": "Mr Hale in the moment",
+      "audienceReadZh": "Mr Hale的瞬间",
+      "performance": {
+        "gazeTarget": "edith",
+        "reactionCause": "kitchen is introduced with Mr Hale, Edith in place",
+        "reactionCauseZh": "交代「Sunday」与Mr Hale、Edith的站位"
+      },
+      "music": {
+        "energy": 0.7
+      }
+    },
+    {
+      "id": "shot_17",
+      "scene": 4,
+      "beat": "reaction",
+      "role": "Reaction / 反应",
+      "backdrop": "kitchen",
+      "grade": "pop",
+      "durationSec": 2.08,
+      "camera": {
+        "size": "cu",
+        "subject": "edith",
+        "side": "left",
+        "move": "push_in",
+        "intensity": 0.6
+      },
+      "actors": [
+        {
+          "castId": "hale",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "edith"
+          },
+          "handPropR": "tea",
+          "interaction": {
+            "hand": "right",
+            "propId": "tea",
+            "intent": "hold",
+            "contact": "grip",
+            "visibility": "camera-facing"
+          }
+        },
+        {
+          "castId": "edith",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "expressionTo": "grin",
+          "expressionAt": 0.25,
+          "gaze": {
+            "targetId": "hale"
+          }
+        }
+      ],
+      "actionEn": "Edith's face turns grin in response to Mr Hale holds up the Tea",
+      "actionZh": "Edith听到/看到「Mr Hale亮出Tea」，表情变为grin",
+      "music": {
+        "energy": 0.72
+      },
+      "cameraEn": "close-up, eye-level, 60mm lens, slow dolly push-in",
+      "cameraZh": "近景特写，平视，60mm，缓慢推近",
+      "beatIntent": "Edith's face turns grin in response to Mr Hale holds up the Tea",
+      "beatIntentZh": "Edith听到/看到「Mr Hale亮出Tea」，表情变为grin",
+      "audienceRead": "How that landed on Edith",
+      "audienceReadZh": "Edith对此的反应",
+      "performance": {
+        "gazeTarget": "hale",
+        "reactionCause": "Mr Hale holds up the Tea",
+        "reactionCauseZh": "Mr Hale亮出Tea"
+      }
+    },
+    {
+      "id": "shot_18",
+      "scene": 5,
+      "beat": "establish",
+      "role": "Establish / 建立镜头",
+      "backdrop": "home",
+      "grade": "pop",
+      "durationSec": 3.34,
+      "camera": {
+        "size": "ws",
+        "move": "truck_right",
+        "lens": 24,
+        "intensity": 0.8
+      },
+      "actors": [
+        {
+          "castId": "hale",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "edith"
+          }
+        },
+        {
+          "castId": "edith",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "hale"
+          }
+        }
+      ],
+      "actionEn": "home is introduced with Mr Hale, Edith in place",
+      "actionZh": "交代「Next Sunday」与Mr Hale、Edith的站位",
+      "music": {
+        "energy": 0.45
+      },
+      "transitionIn": "whip_right",
+      "titleCard": {
+        "zh": "Next Sunday",
+        "en": ""
+      },
+      "cameraEn": "wide shot, eye-level, 24mm lens, lateral truck right",
+      "cameraZh": "远景/全景，平视，24mm，横移向右",
+      "beatIntent": "home is introduced with Mr Hale, Edith in place",
+      "beatIntentZh": "交代「Next Sunday」与Mr Hale、Edith的站位",
+      "audienceRead": "Where we are and who is here",
+      "audienceReadZh": "交代地点与在场人物",
+      "performance": {
+        "gazeTarget": "edith",
+        "reactionCause": "Edith's face turns grin in response to Mr Hale holds up the Tea",
+        "reactionCauseZh": "Edith听到/看到「Mr Hale亮出Tea」，表情变为grin"
+      }
+    },
+    {
+      "id": "shot_19",
+      "scene": 5,
+      "beat": "give",
+      "role": "Prop / 道具",
+      "backdrop": "home",
+      "grade": "pop",
+      "durationSec": 1.89,
+      "camera": {
+        "size": "ms",
+        "subject": [
+          "edith",
+          "edith:hand_r"
+        ],
+        "move": "push_in",
+        "intensity": 0.45,
+        "handheld": 0.08
+      },
+      "actors": [
+        {
+          "castId": "hale",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "edith"
+          }
+        },
+        {
+          "castId": "edith",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": 0,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "hale"
+          },
+          "handPropR": "tea"
+        }
+      ],
+      "interaction": {
+        "actorId": "edith",
+        "hand": "right",
+        "propId": "tea",
+        "intent": "present",
+        "contact": "flush-flat",
+        "visibility": "camera-facing"
+      },
+      "actionEn": "Edith holds up the Tea",
+      "actionZh": "Edith亮出Tea",
+      "cameraEn": "medium shot, eye-level, 35mm lens, slow dolly push-in, subtle handheld drift",
+      "cameraZh": "中景，平视，35mm，缓慢推近，轻微手持晃动",
+      "beatIntent": "Edith holds up the Tea",
+      "beatIntentZh": "Edith亮出Tea",
+      "audienceRead": "Edith in the moment",
+      "audienceReadZh": "Edith的瞬间",
+      "performance": {
+        "gazeTarget": "hale",
+        "reactionCause": "home is introduced with Mr Hale, Edith in place",
+        "reactionCauseZh": "交代「Next Sunday」与Mr Hale、Edith的站位"
+      },
+      "music": {
+        "energy": 0.78
+      }
+    },
+    {
+      "id": "shot_20",
+      "scene": 5,
+      "beat": "line",
+      "role": "Dialogue / 台词",
+      "backdrop": "home",
+      "grade": "pop",
+      "durationSec": 3.53,
+      "camera": {
+        "size": "ms",
+        "subject": [
+          "edith",
+          "hale"
+        ],
+        "move": "static",
+        "intensity": 0.5,
+        "handheld": 0.08
+      },
+      "actors": [
+        {
+          "castId": "hale",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "edith"
+          }
+        },
+        {
+          "castId": "edith",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "hale"
+          },
+          "handPropR": "tea",
+          "interaction": {
+            "hand": "right",
+            "propId": "tea",
+            "intent": "hold",
+            "contact": "grip",
+            "visibility": "camera-facing"
+          }
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "edith",
+          "zh": "Have you told me this before?",
+          "en": "Have you told me this before?",
+          "emotion": ""
+        }
+      ],
+      "actionEn": "Edith faces Mr Hale, delivering \"Have you told me this before?\"",
+      "actionZh": "Edith面向Mr Hale，说出「Have you told m…」",
+      "beatIntent": "Edith says \"Have you told me this before?\"",
+      "audienceRead": "Edith is talking",
+      "cameraEn": "medium shot, eye-level, 35mm lens, locked-off static camera, subtle handheld drift",
+      "cameraZh": "中景，平视，35mm，固定机位，轻微手持晃动",
+      "beatIntentZh": "Edith说「Have you told me this b…」",
+      "audienceReadZh": "Edith在说话",
+      "performance": {
+        "gazeTarget": "hale",
+        "reactionCause": "Edith holds up the Tea",
+        "reactionCauseZh": "Edith亮出Tea"
+      },
+      "music": {
+        "energy": 0.8
+      }
+    },
+    {
+      "id": "shot_21",
+      "scene": 5,
+      "beat": "line",
+      "role": "Dialogue / 台词",
+      "backdrop": "home",
+      "grade": "pop",
+      "durationSec": 1.83,
+      "camera": {
+        "size": "mcu",
+        "subject": "hale",
+        "side": "right",
+        "move": "static",
+        "intensity": 0.5,
+        "handheld": 0.12
+      },
+      "actors": [
+        {
+          "castId": "hale",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "edith"
+          }
+        },
+        {
+          "castId": "edith",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "hale"
+          },
+          "handPropR": "tea",
+          "interaction": {
+            "hand": "right",
+            "propId": "tea",
+            "intent": "hold",
+            "contact": "grip",
+            "visibility": "camera-facing"
+          }
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "hale",
+          "zh": "Every Sunday.",
+          "en": "Every Sunday.",
+          "emotion": ""
+        }
+      ],
+      "actionEn": "Mr Hale faces Edith, delivering \"Every Sunday.\"",
+      "actionZh": "Mr Hale面向Edith，说出「Every Sunday.」",
+      "beatIntent": "Mr Hale says \"Every Sunday.\"",
+      "audienceRead": "Mr Hale is talking",
+      "cameraEn": "medium close-up, eye-level, 45mm lens, locked-off static camera, subtle handheld drift",
+      "cameraZh": "中近景，平视，45mm，固定机位，轻微手持晃动",
+      "beatIntentZh": "Mr Hale说「Every Sunday.」",
+      "audienceReadZh": "Mr Hale在说话",
+      "performance": {
+        "gazeTarget": "edith",
+        "reactionCause": "Edith says \"Have you told me this before?\"",
+        "reactionCauseZh": "Edith说「Have you told me this b…」"
+      },
+      "music": {
+        "energy": 0.84
+      }
+    },
+    {
+      "id": "shot_22",
+      "scene": 5,
+      "beat": "line",
+      "role": "Dialogue / 台词",
+      "backdrop": "home",
+      "grade": "pop",
+      "durationSec": 2.68,
+      "camera": {
+        "size": "mcu",
+        "subject": "edith",
+        "ots": "hale",
+        "move": "static",
+        "handheld": 0.1
+      },
+      "actors": [
+        {
+          "castId": "hale",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "edith"
+          }
+        },
+        {
+          "castId": "edith",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "happy",
+          "gaze": {
+            "targetId": "hale"
+          },
+          "handPropR": "tea",
+          "interaction": {
+            "hand": "right",
+            "propId": "tea",
+            "intent": "hold",
+            "contact": "grip",
+            "visibility": "camera-facing"
+          }
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "edith",
+          "zh": "Then tell me again.",
+          "en": "Then tell me again.",
+          "emotion": "happy"
+        }
+      ],
+      "actionEn": "Edith gives a warm little nod toward Mr Hale, delivering \"Then tell me again.\"",
+      "actionZh": "Edith朝对方开心地点头，看向Mr Hale，说出「Then tell me ag…」",
+      "beatIntent": "Edith says \"Then tell me again.\" (happy)",
+      "audienceRead": "Edith is happy",
+      "cameraEn": "medium close-up, eye-level, 45mm lens, locked-off static camera, over hale's shoulder, subtle handheld drift",
+      "cameraZh": "中近景，平视，45mm，固定机位，越过hale肩膀，轻微手持晃动",
+      "beatIntentZh": "Edith说「Then tell me again.」",
+      "audienceReadZh": "Edith（happy）在说话",
+      "performance": {
+        "gazeTarget": "hale",
+        "reactionCause": "Mr Hale says \"Every Sunday.\"",
+        "reactionCauseZh": "Mr Hale说「Every Sunday.」"
+      },
+      "music": {
+        "energy": 0.86
+      }
+    },
+    {
+      "id": "shot_23",
+      "scene": 6,
+      "beat": "insert",
+      "role": "Insert / 道具特写",
+      "backdrop": "shop",
+      "grade": "pop",
+      "durationSec": 1.39,
+      "camera": {
+        "size": "insert",
+        "subject": "desk",
+        "move": "push_in",
+        "intensity": 0.4,
+        "lens": 55
+      },
+      "actors": [
+        {
+          "castId": "nora",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "hale"
+          }
+        },
+        {
+          "castId": "hale",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "nora"
+          }
+        }
+      ],
+      "actionEn": "detail of desk (seen again)",
+      "actionZh": "desk细节特写（再次出现）",
+      "transitionIn": "whip_right",
+      "titleCard": {
+        "zh": "Pay what you can",
+        "en": ""
+      },
+      "cameraEn": "insert detail shot, eye-level, 55mm lens, slow dolly push-in",
+      "cameraZh": "道具插入特写，平视，55mm，缓慢推近",
+      "beatIntent": "detail of desk",
+      "beatIntentZh": "desk细节特写",
+      "audienceRead": "This object matters next",
+      "audienceReadZh": "这个东西接下来很关键",
+      "performance": {
+        "gazeTarget": "hale",
+        "reactionCause": "Edith says \"Then tell me again.\" (happy)",
+        "reactionCauseZh": "Edith说「Then tell me again.」"
+      },
+      "music": {
+        "energy": 0.95
+      }
+    },
+    {
+      "id": "shot_24",
+      "scene": 6,
+      "beat": "give",
+      "role": "Prop / 道具",
+      "backdrop": "shop",
+      "grade": "pop",
+      "durationSec": 1.74,
+      "camera": {
+        "size": "ms",
+        "subject": [
+          "nora",
+          "nora:hand_r"
+        ],
+        "move": "push_in",
+        "intensity": 0.45,
+        "handheld": 0.08
+      },
+      "actors": [
+        {
+          "castId": "nora",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "hale"
+          },
+          "handPropR": "envelope"
+        },
+        {
+          "castId": "hale",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "nora"
+          }
+        }
+      ],
+      "interaction": {
+        "actorId": "nora",
+        "hand": "right",
+        "propId": "envelope",
+        "intent": "present",
+        "contact": "flush-flat",
+        "visibility": "camera-facing"
+      },
+      "actionEn": "Nora holds up the Pension",
+      "actionZh": "Nora亮出Pension",
+      "cameraEn": "medium shot, eye-level, 35mm lens, slow dolly push-in, subtle handheld drift",
+      "cameraZh": "中景，平视，35mm，缓慢推近，轻微手持晃动",
+      "beatIntent": "Nora holds up the Pension",
+      "beatIntentZh": "Nora亮出Pension",
+      "audienceRead": "Nora in the moment",
+      "audienceReadZh": "Nora的瞬间",
+      "performance": {
+        "gazeTarget": "hale",
+        "reactionCause": "detail of desk",
+        "reactionCauseZh": "desk细节特写"
+      },
+      "music": {
+        "energy": 0.95
+      }
+    },
+    {
+      "id": "shot_25",
+      "scene": 6,
+      "beat": "reaction",
+      "role": "Reaction / 反应",
+      "backdrop": "shop",
+      "grade": "pop",
+      "durationSec": 1.86,
+      "camera": {
+        "size": "cu",
+        "subject": "hale",
+        "side": "left",
+        "move": "push_in",
+        "intensity": 0.6
+      },
+      "actors": [
+        {
+          "castId": "nora",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "hale"
+          },
+          "handPropR": "envelope",
+          "interaction": {
+            "hand": "right",
+            "propId": "envelope",
+            "intent": "hold",
+            "contact": "grip",
+            "visibility": "camera-facing"
+          }
+        },
+        {
+          "castId": "hale",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "expressionTo": "smile",
+          "expressionAt": 0.25,
+          "gaze": {
+            "targetId": "nora"
+          }
+        }
+      ],
+      "actionEn": "Mr Hale's face turns smile in response to Nora holds up the Pension",
+      "actionZh": "Mr Hale听到/看到「Nora亮出Pension」，表情变为smile",
+      "music": {
+        "energy": 0.95
+      },
+      "cameraEn": "close-up, eye-level, 60mm lens, slow dolly push-in",
+      "cameraZh": "近景特写，平视，60mm，缓慢推近",
+      "beatIntent": "Mr Hale's face turns smile in response to Nora holds up the Pension",
+      "beatIntentZh": "Mr Hale听到/看到「Nora亮出Pension」，表情变为smile",
+      "audienceRead": "How that landed on Mr Hale",
+      "audienceReadZh": "Mr Hale对此的反应",
+      "performance": {
+        "gazeTarget": "nora",
+        "reactionCause": "Nora holds up the Pension",
+        "reactionCauseZh": "Nora亮出Pension"
+      }
+    },
+    {
+      "id": "shot_26",
+      "scene": 7,
+      "beat": "establish",
+      "role": "Establish / 建立镜头",
+      "backdrop": "home",
+      "grade": "pop",
+      "durationSec": 3.02,
+      "camera": {
+        "size": "ws",
+        "move": "truck_right",
+        "lens": 24,
+        "intensity": 0.8
+      },
+      "actors": [
+        {
+          "castId": "nora",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "edith"
+          }
+        },
+        {
+          "castId": "hale",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "edith"
+          }
+        },
+        {
+          "castId": "edith",
+          "pos": [
+            0,
+            0,
+            0.55
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "nora"
+          }
+        }
+      ],
+      "actionEn": "home is introduced with Nora, Mr Hale, Edith in place",
+      "actionZh": "交代「Three cups」与Nora、Mr Hale、Edith的站位",
+      "music": {
+        "energy": 0.45
+      },
+      "transitionIn": "whip_right",
+      "titleCard": {
+        "zh": "Three cups",
+        "en": ""
+      },
+      "cameraEn": "wide shot, eye-level, 24mm lens, lateral truck right",
+      "cameraZh": "远景/全景，平视，24mm，横移向右",
+      "beatIntent": "home is introduced with Nora, Mr Hale, Edith in place",
+      "beatIntentZh": "交代「Three cups」与Nora、Mr Hale、Edith的站位",
+      "audienceRead": "Where we are and who is here",
+      "audienceReadZh": "交代地点与在场人物",
+      "performance": {
+        "gazeTarget": "edith",
+        "reactionCause": "Mr Hale's face turns smile in response to Nora holds up the Pension",
+        "reactionCauseZh": "Mr Hale听到/看到「Nora亮出Pension」，表情变为smi…"
+      }
+    },
+    {
+      "id": "shot_27",
+      "scene": 7,
+      "beat": "give",
+      "role": "Prop / 道具",
+      "backdrop": "home",
+      "grade": "pop",
+      "durationSec": 2.39,
+      "camera": {
+        "size": "ms",
+        "subject": [
+          "nora",
+          "nora:hand_r"
+        ],
+        "move": "push_in",
+        "intensity": 0.45,
+        "handheld": 0.08
+      },
+      "actors": [
+        {
+          "castId": "nora",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "edith"
+          },
+          "handPropR": "tea"
+        },
+        {
+          "castId": "hale",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "edith"
+          }
+        },
+        {
+          "castId": "edith",
+          "pos": [
+            0,
+            0,
+            0.55
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "nora"
+          }
+        }
+      ],
+      "interaction": {
+        "actorId": "nora",
+        "hand": "right",
+        "propId": "tea",
+        "intent": "present",
+        "contact": "flush-flat",
+        "visibility": "camera-facing"
+      },
+      "actionEn": "Nora holds up the Tea",
+      "actionZh": "Nora亮出Tea",
+      "cameraEn": "medium shot, eye-level, 35mm lens, slow dolly push-in, subtle handheld drift",
+      "cameraZh": "中景，平视，35mm，缓慢推近，轻微手持晃动",
+      "beatIntent": "Nora holds up the Tea",
+      "beatIntentZh": "Nora亮出Tea",
+      "audienceRead": "Nora in the moment",
+      "audienceReadZh": "Nora的瞬间",
+      "performance": {
+        "gazeTarget": "edith",
+        "reactionCause": "home is introduced with Nora, Mr Hale, Edith in place",
+        "reactionCauseZh": "交代「Three cups」与Nora、Mr Hale、Edith的站位"
+      },
+      "music": {
+        "energy": 0.95
+      }
+    },
+    {
+      "id": "shot_28",
+      "scene": 7,
+      "beat": "line",
+      "role": "Dialogue / 台词",
+      "backdrop": "home",
+      "grade": "pop",
+      "durationSec": 2.95,
+      "camera": {
+        "size": "ms",
+        "subject": [
+          "hale",
+          "edith"
+        ],
+        "move": "static",
+        "intensity": 0.5,
+        "handheld": 0.08
+      },
+      "actors": [
+        {
+          "castId": "nora",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "edith"
+          },
+          "handPropR": "tea",
+          "interaction": {
+            "hand": "right",
+            "propId": "tea",
+            "intent": "hold",
+            "contact": "grip",
+            "visibility": "camera-facing"
+          }
+        },
+        {
+          "castId": "hale",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "edith"
+          }
+        },
+        {
+          "castId": "edith",
+          "pos": [
+            0,
+            0,
+            0.55
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "hale"
+          }
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "hale",
+          "zh": "Come sit with us.",
+          "en": "Come sit with us.",
+          "emotion": ""
+        }
+      ],
+      "actionEn": "Mr Hale faces Edith, delivering \"Come sit with us.\"",
+      "actionZh": "Mr Hale面向Edith，说出「Come sit with u…」",
+      "beatIntent": "Mr Hale says \"Come sit with us.\"",
+      "audienceRead": "Mr Hale is talking",
+      "cameraEn": "medium shot, eye-level, 35mm lens, locked-off static camera, subtle handheld drift",
+      "cameraZh": "中景，平视，35mm，固定机位，轻微手持晃动",
+      "beatIntentZh": "Mr Hale说「Come sit with us.」",
+      "audienceReadZh": "Mr Hale在说话",
+      "performance": {
+        "gazeTarget": "edith",
+        "reactionCause": "Nora holds up the Tea",
+        "reactionCauseZh": "Nora亮出Tea"
+      },
+      "music": {
+        "energy": 0.45
+      }
+    },
+    {
+      "id": "shot_29",
+      "scene": 7,
+      "beat": "reaction",
+      "role": "Reaction / 反应",
+      "backdrop": "home",
+      "grade": "pop",
+      "durationSec": 2.55,
+      "camera": {
+        "size": "cu",
+        "subject": "nora",
+        "side": "right",
+        "move": "push_in",
+        "intensity": 0.6
+      },
+      "actors": [
+        {
+          "castId": "nora",
+          "pos": [
+            -0.62,
+            0,
+            0.08
+          ],
+          "yaw": 0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "expressionTo": "smile",
+          "expressionAt": 0.25,
+          "gaze": {
+            "targetId": "edith"
+          },
+          "handPropR": "tea",
+          "interaction": {
+            "hand": "right",
+            "propId": "tea",
+            "intent": "hold",
+            "contact": "grip",
+            "visibility": "camera-facing"
+          }
+        },
+        {
+          "castId": "hale",
+          "pos": [
+            0.62,
+            0,
+            0
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "deadpan",
+          "gaze": {
+            "targetId": "edith"
+          }
+        },
+        {
+          "castId": "edith",
+          "pos": [
+            0,
+            0,
+            0.55
+          ],
+          "yaw": -0.42,
+          "pose": "idle",
+          "expression": "smile",
+          "gaze": {
+            "targetId": "nora"
+          }
+        }
+      ],
+      "actionEn": "Nora's face turns smile in response to Mr Hale says \"Come sit with us.\"",
+      "actionZh": "Nora听到/看到「Mr Hale说「Come sit…」，表情变为smile",
+      "music": {
+        "energy": 0.45
+      },
+      "cameraEn": "close-up, eye-level, 60mm lens, slow dolly push-in",
+      "cameraZh": "近景特写，平视，60mm，缓慢推近",
+      "beatIntent": "Nora's face turns smile in response to Mr Hale says \"Come sit with us.\"",
+      "beatIntentZh": "Nora听到/看到「Mr Hale说「Come sit…」，表情变为smile",
+      "audienceRead": "How that landed on Nora",
+      "audienceReadZh": "Nora对此的反应",
+      "performance": {
+        "gazeTarget": "edith",
+        "reactionCause": "Mr Hale says \"Come sit with us.\"",
+        "reactionCauseZh": "Mr Hale说「Come sit with us.」"
+      }
+    }
+  ]
+}

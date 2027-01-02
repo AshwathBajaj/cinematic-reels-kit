@@ -31,9 +31,11 @@ Do not open `.blend`, `.png`, `.mp4` or `.wav` files as text. Review pictures wi
 
 ## New reel in 7 steps
 1. Copy `templates/beat-sheet.md` and fill it in (logline, hook, plant, twist, end line).
-2. Write `script.json` and `words.json` (22-28 words per 10 s).
+2. Follow docs/narrator.md. Write the script as paragraphs, use the saved Half V2 narrator for every line, and time words.json and captions from the final performance.
 3. Copy the nearest example scene and edit only the scene script.
 4. Render a 10 s pilot first or use the specific pilot length in the brief. Wait for approval before rendering the rest. Run `contact_sheet.py` and `check_framing.py`.
 5. Render in full, grade, add audio, normalize (`tools/master_audio.sh`).
 6. Run `tools/check_reel.py` and tick `docs/pre-publish-checklist.md`.
 7. After 48 hours, add one line to `docs/learnings.md` with what the retention graph showed.
+
+For block animation requests, read docs/block-mode.md and use examples/sunday-price as a starting point. Keep cinematic mode as the default.

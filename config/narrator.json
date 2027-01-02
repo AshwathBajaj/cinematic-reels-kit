@@ -1,0 +1,44 @@
+{
+  "name": "The Half V2 — daughter",
+  "saved_voice_description": "A fictional woman in her late twenties with a natural Indian English accent, warm and soft with slightly husky low mids. She recalls a childhood memory close to the microphone, unhurried, intimate, minimal vibrato, gentle breath, clear consonants, around 140 words per minute, no theatrical emphasis.",
+  "provider": "Sound",
+  "method": "extend_audio",
+  "speaker_count": 1,
+  "initial_takes": 1,
+  "caption": {
+    "language": "English",
+    "description": "A woman speaking intimately and fluently to a friend about her father. A natural easy conversation from the first word. Keep one consistent feminine voice, recounting quoted words herself, with gently amused curiosity. Connect words loosely and let thoughts tumble out in phrases. Clean close dry speech."
+  },
+  "adaptation": "Replace only the subject and emotional cue to suit the story. Keep the same speaker for dialogue.",
+  "words_per_minute": 140,
+  "format": {
+    "channels": 1,
+    "sample_rate_hz": 48000
+  },
+  "source": "The-Half-V2-Final.mp4",
+  "example_only": {
+    "opening_seed": 639275,
+    "section_starts_seconds": [
+      0.16,
+      34.66,
+      52.53,
+      66.55
+    ],
+    "lead_trim_seconds": [
+      0,
+      3.98,
+      2.52,
+      0
+    ],
+    "tempo": [
+      1,
+      0.88,
+      0.91,
+      1
+    ],
+    "speech_rms": 0.084,
+    "fade_in_ms": 15,
+    "fade_out_ms": 12,
+    "relative_fx_gain": 0.34
+  }
+}
