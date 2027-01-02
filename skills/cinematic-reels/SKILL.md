@@ -16,6 +16,14 @@ Use the single approved Sound narrator from The Half V2 Final for all new reels 
 
 Start with the most urgent visible question. Decide what the viewer must understand before the next cut. Write a beat sheet with time, spoken phrase, visible evidence, acting, camera, light, caption and sound cue. Mark the time of the stressed word and the frame when its meaning becomes clear. Keep factual research separate from illustrative staging.
 
+## Sunday Price V2.3 defaults for every reel
+
+Apply to both cinematic and block reels unless the user asks otherwise. See examples/sunday-price/v2.3/README.md. Keep the same private narrator. Use the dry nora.flac performance as a listening reference. Speak in connected thoughts with gentle falling pitch at natural pauses. Let syllables trail off without clipping. Narrate the closing quote in the same take when possible.
+
+Play soft solo piano continuously from the opening through the invitation. Default to 60–70 BPM, with no vocals, drums or large swells. Shift to a distinct warmer melody at the emotional reveal. Keep the V2.3 level on every reel. Target −17.5 dB piano RMS relative to the voice over active speech, including 3 dB of smooth ducking. Use config/reel.config.json and tools/mix_reel.py. Do not apply a second duck or a fixed volume cut to an arbitrary track. Preserve space before twists by easing the piano down while maintaining continuity. Master with tools/master_audio.sh and check the encoded audio in mono.
+
+Keep the last scene visible and moving under the spoken quote. Use large yellow text with a dark outline clear of eyes and hands. Follow with a short personal question and a separate invitation to share, both tailored to the story. Leave the piano audible to the final fade. Budget these beats inside the requested duration. Use examples/sunday-price/v2.3/ending.py for the overlay.
+
 ## Block style reels
 
 When the user selects block mode, read docs/block-mode.md in the kit. Keep the cinematic Blender workflow available for other requests. Use the approved single narrator for dialogue as well as narration. Lock English character names, clothing, props and locations in the screenplay before compiling the cast.
@@ -37,7 +45,7 @@ Animate the gaze toward the listener or held object with a small lead before hea
 - Target 60–90 seconds unless the brief requires another duration. Identify the payoff character in the first third. Keep the reason for their importance concealed. Show the hook within two seconds.
 - Nothing under feet except fitted footwear and the intended surface. Check for extra soles, unmotivated slabs, sliding and missing contact shadows. Props must touch hands. Parent held items or solve the wrist to the handle. Check the approach, grip, release and reverse angle. Pin crutch pads and handgrips to the character.
 - Render moving shots at 24 distinct poses per second and at least 720 × 1280. Review the opening, camera extremes and final frame of every shot. Use the headroom report in examples/one-shoe, then inspect the actual render.
-- Position normal captions 62–70% down from the top or use a high alternate around 13%. Protect faces and gestures. Use the bundled Lato Black font. Reserve two seconds for the takeaway card and a separate beat for the question.
+- Position normal captions 62–70% down from the top or use a high alternate around 13%. Protect faces and gestures. Use the bundled Lato Black font. Time the takeaway to the spoken line, then allow a question and invitation.
 - Check the encoded track near −14 LUFS integrated and at or below −1 dBTP. Review the cover at mobile size. Complete docs/pre-publish.md before delivery.
 
 ## Default lead for new reels
@@ -123,4 +131,4 @@ Approximate times from four supplied edits at 23.976 fps. These observations des
 
 ## Pilot approval and visual continuity
 
-Use the pilot cutoff in the shot list. Include the whole action at the cutoff and pause for review when requested. Check a contact sheet with guides at 12% and 72% and run the framing check every six frames. Compare the opening clue with its later reveal at phone size. Keep the boat markings, scratch and post in the same relative positions. Reserve the final two seconds for the end card.
+Use the pilot cutoff in the shot list. Include the whole action at the cutoff and pause for review when requested. Check a contact sheet with guides at 12% and 72% and run the framing check every six frames. Compare the opening clue with its later reveal at phone size. Keep the boat markings, scratch and post in the same relative positions. Keep the live final scene under the closing text.

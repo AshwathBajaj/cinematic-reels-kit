@@ -74,3 +74,5 @@ The scene builder regenerates The-Half.blend and tracks.json. Save manual edits 
 [Block animation guide](docs/block-mode.md) · [Sunday Price example](examples/sunday-price/)
 
 [Sunday Price V2 · toy town and reusable lighting](examples/sunday-price/v2/)
+
+[Sunday Price V2.3 · default narration, piano mix and ending](examples/sunday-price/v2.3/)

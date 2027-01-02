@@ -1,5 +1,5 @@
 {
-  "name": "The Half V2 — daughter",
+  "name": "The Half V2 â€” daughter",
   "saved_voice_description": "A fictional woman in her late twenties with a natural Indian English accent, warm and soft with slightly husky low mids. She recalls a childhood memory close to the microphone, unhurried, intimate, minimal vibrato, gentle breath, clear consonants, around 140 words per minute, no theatrical emphasis.",
   "provider": "Sound",
   "method": "extend_audio",
@@ -7,7 +7,7 @@
   "initial_takes": 1,
   "caption": {
     "language": "English",
-    "description": "A woman speaking intimately and fluently to a friend about her father. A natural easy conversation from the first word. Keep one consistent feminine voice, recounting quoted words herself, with gently amused curiosity. Connect words loosely and let thoughts tumble out in phrases. Clean close dry speech."
+    "description": "Tell the story quietly to one close friend. Connect words in natural phrases. Let the pitch fall gently and the last syllable taper at a thought boundary. Keep small breaths and quote dialogue yourself. Soften the final takeaway. Clean, close, dry speech."
   },
   "adaptation": "Replace only the subject and emotional cue to suit the story. Keep the same speaker for dialogue.",
   "words_per_minute": 140,

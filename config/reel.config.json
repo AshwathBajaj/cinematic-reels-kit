@@ -34,7 +34,13 @@
   "audio": {
     "target_lufs": -14,
     "true_peak_dbfs": -1.5,
-    "loudness_range": 9
+    "loudness_range": 9,
+    "piano": {
+      "relative_db": -17.5,
+      "duck_db": 3,
+      "continuous": true,
+      "reference": "Sunday Price V2.3"
+    }
   },
   "quality_gates": {
     "min_effective_fps": 20,
